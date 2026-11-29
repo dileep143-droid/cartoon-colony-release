@@ -3,6 +3,9 @@
 #   python shorts_daily.py <lang>      (te hi ta en bn; the GitHub matrix runs all 5)
 # Queue = data/shorts/queue_<lang>.json (built on the laptop by E:/mb_builds/shorts_v1/queue_shorts.py). A Short counts as done when a video with
 # its exact title exists on the channel (public, private or scheduled) -> re-runs never duplicate. Quota/upload errors stop this channel for today.
+# 29 Nov 2026 (owner retitles uploaded videos): a Short ALSO counts as done when (a) its queue id is in data/shorts/uploaded_<lang>.json
+# (queue id -> YouTube videoId, written on the laptop) or (b) a video on the channel carries the queue id as a tag (every upload from
+# now on gets that tag). So renaming a video on YouTube never makes the timer upload it again.
 # After the upload the pinned-question text is posted as a top-level comment (the owner pins it by hand; the API cannot pin). If that fails
 # (e.g. video still private), every later run re-tries it once the video is public. Nothing secret (tokens, links) is ever printed.
 # DRY=1: everything except videos.insert / commentThreads.insert; DAYS=n (dry only) projects the next n days' schedule.
@@ -25,6 +28,8 @@ PER_DAY = min(PER_DAY, len(SLOTS_IST))
 BUCKET = "eduorbex-media"
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "shorts")
 queue = json.load(open(os.path.join(D, f"queue_{code}.json"), encoding="utf-8"))["items"]
+_um = os.path.join(D, f"uploaded_{code}.json")                      # 29 Nov: queue id -> videoId of every Short already uploaded
+uploaded = json.load(open(_um, encoding="utf-8")).get("items", {}) if os.path.exists(_um) else {}
 def clean(e):   # error text without links or the R2 endpoint
     s = re.sub(r"https?://\S+", "<link>", str(e))
     return s.replace(os.environ.get("CF_R2_ENDPOINT") or "#none#", "R2")[-200:]
@@ -51,18 +56,34 @@ while True:                                               # every title already 
     for i in r["items"]: have[i["snippet"]["title"].strip()] = i["contentDetails"]["videoId"]
     tok = r.get("nextPageToken")
     if not tok or len(have) > 1000: break
-print(f"RESULT {code} channel has {len(have)} videos, queue {len(queue)}, {sum(q['title'] in have for q in queue)} of them already on the channel", flush=True)
+qids = {q["id"] for q in queue}; tagged = {}; onch = set(have.values())
+allv = list(onch)
+for k in range(0, len(allv), 50):                         # 29 Nov: queue-id tags on the channel's videos (1 unit per 50 videos)
+    for v in retry(lambda: yt.videos().list(part="snippet", id=",".join(allv[k:k + 50])).execute())["items"]:
+        for t in v["snippet"].get("tags", []):
+            if t in qids: tagged.setdefault(t, v["id"])
+done_vid = {}                                             # queue id -> videoId: done by id map, by id tag, or by exact title
+for q in queue:
+    t = q["title"][:100].strip()
+    if q["id"] in uploaded: done_vid[q["id"]] = uploaded[q["id"]]
+    elif q["id"] in tagged: done_vid[q["id"]] = tagged[q["id"]]
+    elif t in have: done_vid[q["id"]] = have[t]
+gone = [i for i, v in done_vid.items() if v not in onch]
+print(f"RESULT {code} channel has {len(have)} videos, queue {len(queue)}, {len(done_vid)} of them already on the channel "
+      f"(id map {sum(q['id'] in uploaded for q in queue)}, id tag {len(tagged)}, exact title {sum(q['title'][:100].strip() in have for q in queue)})"
+      + (f" | WARNING {len(gone)} mapped videos not found on the channel (deleted?) - still treated as done: {gone[:5]}" if gone else ""), flush=True)
 
 def comment(vid, text):
     yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": text}}}}).execute()
 
 # 1) comments that could not be posted earlier (video was still private) -> post once the video is public and has no comment from us
-qt = {q["title"]: q for q in queue if q["title"] in have}
-vids = [have[t] for t in qt]
+byid = {q["id"]: q for q in queue}
+qv = {v: byid[i] for i, v in done_vid.items() if v in onch}       # 29 Nov: by videoId (titles may have been changed on YouTube)
+vids = list(qv)
 for k in range(0, len(vids), 50):
     for v in retry(lambda: yt.videos().list(part="snippet,status", id=",".join(vids[k:k + 50])).execute())["items"]:
         if v["status"].get("privacyStatus") != "public": continue
-        q = qt.get(v["snippet"]["title"].strip())
+        q = qv.get(v["id"])
         if not q: continue
         try:
             th = retry(lambda: yt.commentThreads().list(part="snippet", videoId=v["id"], maxResults=100, textFormat="plainText").execute())["items"]
@@ -84,7 +105,7 @@ for day in range(DAYS):
     for q in queue:
         if done >= PER_DAY or stopped: break
         title = q["title"][:100].strip()
-        if title in have: continue
+        if q["id"] in done_vid or title in have: continue
         if any(x in q["id"] for x in ("cow", "amb")): continue                   # never these (owner)
         key = q["r2"]; path = os.path.basename(key)
         try: size = S3.head_object(Bucket=BUCKET, Key=key)["ContentLength"]
@@ -94,7 +115,7 @@ for day in range(DAYS):
             if day == 0:                                                         # real download only for today's item(s)
                 S3.download_file(BUCKET, key, path); size = os.path.getsize(path); os.remove(path)
             print(f"RESULT {code} DRY | {when:%a %d %b %Y %H:%M} IST | {title} | {size // 1_000_000} MB | comment: {q['comment'][:60]}", flush=True)
-            done += 1; done_total += 1; have[title] = "dry"; continue
+            done += 1; done_total += 1; have[title] = "dry"; done_vid[q["id"]] = "dry"; continue
         try: S3.download_file(BUCKET, key, path)
         except Exception as e: print(f"RESULT {code} {q['id']} R2 DOWNLOAD FAILED {clean(e)}"); continue
         if os.path.getsize(path) < 1_000_000: print(f"RESULT {code} {q['id']} FILE TOO SMALL - skipped"); os.remove(path); continue
@@ -109,7 +130,9 @@ for day in range(DAYS):
                 if r.returncode == 0 and os.path.getsize(tp) > 500_000: os.replace(tp, path)
                 else: print(f"RESULT {code} {q['id']} trim failed - uploading untrimmed", flush=True)
         pub = slots[done].astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        sn = {"title": title, "description": q["description"][:5000], "tags": q["tags"][:30], "categoryId": "27",
+        tags = [t for t in q["tags"][:29] if t != q["id"]]
+        while tags and sum(len(t) + 3 for t in tags) + len(q["id"]) + 3 > 480: tags.pop()      # YouTube: 500 characters of tags in total
+        sn = {"title": title, "description": q["description"][:5000], "tags": tags + [q["id"]], "categoryId": "27",
               "defaultLanguage": code, "defaultAudioLanguage": code}
         body = {"snippet": sn, "status": {"privacyStatus": "private", "publishAt": pub, "selfDeclaredMadeForKids": False, "embeddable": True,
                                           "containsSyntheticMedia": True}}
@@ -118,10 +141,11 @@ for day in range(DAYS):
             while res is None: _, res = req.next_chunk()
         except Exception as e:
             print(f"RESULT {code} {q['id']} STOPPED {clean(e)}"); os.remove(path); stopped = True; break     # quota or upload limit -> continue tomorrow
-        vid = res["id"]; done += 1; done_total += 1; have[title] = vid; os.remove(path)
+        vid = res["id"]; done += 1; done_total += 1; have[title] = vid; done_vid[q["id"]] = vid; os.remove(path)
+        print(f"UPLOADED_MAP {code} {q['id']} {vid}", flush=True)
         try: comment(vid, q["comment"]); c = "question comment posted (pin it by hand)"
         except Exception as e: c = "comment not yet possible, will retry when public (" + clean(e)[-80:] + ")"
         print(f"RESULT {code} {q['id']} SCHEDULED {when:%d %b %H:%M} IST | {title} | {c}", flush=True)
     if stopped: break
-left = sum(1 for q in queue if q["title"][:100].strip() not in have)
+left = sum(1 for q in queue if q["id"] not in done_vid and q["title"][:100].strip() not in have)
 print(f"RESULT {code} {'DRY ' if DRY else ''}done: {done_total}, still waiting in queue: {left}{' - QUEUE EMPTY, add more Shorts' if left == 0 else ''}")
