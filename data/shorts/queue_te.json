@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-11-26 12:17",
+ "updated": "2026-11-29 11:14",
  "items": [
   {
    "id": "supermoon_tonight_te",
@@ -1809,6 +1809,36 @@
     "సైన్స్ ఫ్యాక్ట్స్"
    ],
    "comment": "చిన్నప్పుడు మీరు అడిగిన మొదటి ఎందుకు ప్రశ్న ఏంటి?"
+  },
+  {
+   "id": "snake_poop_te",
+   "topic": "snake_poop",
+   "part": 0,
+   "group": "snake_poop",
+   "r2": "s2work/shorts1/out/sh_snake_poop_te.mp4",
+   "size": 94774286,
+   "trim_end": 0,
+   "title": "పాము మూత్రం ఎక్కడికి పోతుంది?",
+   "description": "పాముకి తోక దగ్గర ఒకే ఒక్క రంధ్రం ఉంది (cloaca) - మలం, మూత్రం, గుడ్లు అన్నీ అక్కడి నుంచే. మూత్రాశయం లేదు; శరీరం నీటిని వెనక్కి పీల్చుకుని, మిగిలిన మూత్రం సుద్ద లాంటి తెల్లటి ముద్ద (urates) అవుతుంది, అది మలంతో కలిసి వస్తుంది.\nSources: IFLScience (snake poop science) https://www.iflscience.com/the-science-behind-snake-poop-why-is-it-so-weird-76407\nThe Vet Desk (how snakes poop and pee) https://thevetdesk.com/pet-health-wellness/snakes/how-do-snakes-poop-and-pee\nUCL Researchers in Museums (snake poop) https://blogs.ucl.ac.uk/researchers-in-museums/tag/snake-poop\nWikipedia Cloaca https://en.wikipedia.org/wiki/Cloaca\n\n#dileepexplains #shorts #pamu #snakefacts #animalsecrets #everydayscience #telugufacts",
+   "tags": [
+    "snake poop",
+    "where does snake pee go",
+    "snake cloaca",
+    "snake urates",
+    "white part of snake poop",
+    "how do snakes poop",
+    "rat snake india",
+    "snake has no bladder",
+    "animal science",
+    "everyday science",
+    "science explained",
+    "telugu facts",
+    "పాము",
+    "పాము మూత్రం",
+    "పాము ఎలా విసర్జిస్తుంది",
+    "జెర్రిపోతు"
+   ],
+   "comment": "మీ పొలంలో లేదా ఇంటి దగ్గర ఏ పాముని ఎక్కువగా చూశారు?"
   },
   {
    "id": "vb1_te",
