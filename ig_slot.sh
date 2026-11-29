@@ -3,6 +3,7 @@
 # Skips the slot (Reel stays in the queue for tomorrow) if it is more than 150 min late or after 22:30 IST - never night posts.
 # env: DRY, LANGS (space list), IG_TE / IG_HI / IG_EN, R2 secrets
 SLOT="$1"
+if [ -n "$SKIP_BEFORE" ] && [ "${SLOT/:/}" -lt "${SKIP_BEFORE/:/}" ]; then echo "RESULT slot $SLOT skipped (manual run: skip_before $SKIP_BEFORE)"; exit 0; fi
 T=$(date -d "$(TZ=Asia/Kolkata date +%F) $SLOT +0530" +%s); N=$(date +%s)
 if [ "$N" -lt "$T" ]; then echo "waiting $(( (T-N)/60 )) min for $SLOT IST"; sleep $((T-N)); fi
 N=$(date +%s); LATE=$(( (N-T)/60 )); HM=$(TZ=Asia/Kolkata date +%H%M)
