@@ -3,6 +3,10 @@
 # Queue: data/ig/queue_<lang>.json (built on the laptop by E:/mb_builds/shorts_v1/ig_queue.py from the YouTube queue + trending extras).
 # Each item: id, r2 (video key), caption (Instagram style). Never posts twice: a Reel is skipped if a post on the account already
 # starts with the same first caption line. Official Instagram API (Instagram Login): container -> wait FINISHED -> publish.
+# 29 Nov 2026 (owner changes captions to a new hook style): a Reel ALSO counts as posted when its queue id is in data/ig/posted_<lang>.json
+# (queue id -> Instagram media id, written on the laptop), so a changed caption never makes it post again. DRY runs also list the
+# account's posted Reels (POSTED_MEDIA lines: media id, permalink, first caption line) so the laptop can keep that map complete, and try
+# the caption edits in data/ig/caption_probe.json (media id -> caption), reading the caption back to see if the API really changed it.
 # Logs show only channel, time, first caption line and status; never tokens or links.
 import json, os, sys, time, urllib.parse, urllib.request, urllib.error
 import boto3
@@ -26,15 +30,26 @@ def call(method, path, params=None):
         except Exception: pass
         raise RuntimeError(f"HTTP {e.code}: {str(msg)[:160]}") from None
 me = call("GET", f"/{IGID}", {"fields": "username,media_count"}); log("account", me.get("username"), "posts", me.get("media_count"))
-posted = set(); nxt = {"fields": "caption", "limit": 100}
+posted = set(); F = "caption,permalink,timestamp,media_product_type" if DRY else "caption"; nxt = {"fields": F, "limit": 100}
 for _ in range(5):
     r = call("GET", f"/{IGID}/media", nxt)
-    for m in r.get("data", []): posted.add((m.get("caption") or "").split("\n")[0].strip())
+    for m in r.get("data", []):
+        posted.add((m.get("caption") or "").split("\n")[0].strip())
+        if DRY: print("POSTED_MEDIA", lang, m["id"], m.get("permalink", ""), m.get("timestamp", ""), m.get("media_product_type", ""), "|", (m.get("caption") or "").split("\n")[0][:90], flush=True)
     cur = r.get("paging", {}).get("cursors", {}).get("after")
     if not cur or not r.get("paging", {}).get("next"): break
-    nxt = {"fields": "caption", "limit": 100, "after": cur}
+    nxt = {"fields": F, "limit": 100, "after": cur}
 q = json.load(open(f"data/ig/queue_{lang}.json", encoding="utf-8"))["items"]
-todo = [i for i in q if i["caption"].split("\n")[0].strip() not in posted]
+_pm = f"data/ig/posted_{lang}.json"                       # 29 Nov: queue id -> media id of every Reel already posted
+posted_ids = json.load(open(_pm, encoding="utf-8")).get("items", {}) if os.path.exists(_pm) else {}
+todo = [i for i in q if i["id"] not in posted_ids and i["caption"].split("\n")[0].strip() not in posted]
+if DRY and os.path.exists("data/ig/caption_probe.json"):   # 29 Nov: can the API edit a published Reel's caption? (try, then read back)
+    for mid, cap in json.load(open("data/ig/caption_probe.json", encoding="utf-8")).get(lang, {}).items():
+        try: res = call("POST", f"/{mid}", {"caption": cap})
+        except Exception as e: res = str(e)[:160]
+        try: now = (call("GET", f"/{mid}", {"fields": "caption"}).get("caption") or "")
+        except Exception as e: now = "read failed " + str(e)[:80]
+        log("CAPTION_PROBE", mid, "| API answer:", str(res)[:160], "| caption changed:", now.strip() == cap.strip(), "| first line now:", now.split("\n")[0][:70])
 log(f"queue {len(q)}, already posted {len(q) - len(todo)}, left {len(todo)}")
 done = 0
 for it in todo:
