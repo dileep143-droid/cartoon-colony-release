@@ -128,13 +128,13 @@ jobs:
 
           CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
 
-          # a timer run (no inputs) uses: real uploads, 5 a day (08:00 12:30 15:30 18:30 21:00 IST), te/hi/en
+          # a timer run (no inputs) uses: real uploads, 7 a day (07:30 09:30 12:30 15:00 17:30 19:30 21:00 IST), te/hi/en
 
           DRY: ${{ github.event_name == 'schedule' && '0' || inputs.dry }}
 
-          PER_DAY: ${{ inputs.per_day || '5' }}
+          PER_DAY: ${{ inputs.per_day || '7' }}   # owner 29 Nov: 7 a day
 
-          SLOTS: ${{ inputs.slots || '08:00,12:30,15:30,18:30,21:00' }}
+          SLOTS: ${{ inputs.slots || '07:30,09:30,12:30,15:00,17:30,19:30,21:00' }}
 
           DAYS: ${{ inputs.days }}
 
