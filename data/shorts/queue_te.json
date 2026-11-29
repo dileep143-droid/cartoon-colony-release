@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-11-30 05:04",
+ "updated": "2026-11-30 05:16",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -77,7 +77,7 @@
    "part": 0,
    "group": "apple_slowed_old_iphones",
    "r2": "s2work/shorts1/out/sh_apple_slowed_old_iphones_te.mp4",
-   "size": 0,
+   "size": 35139302,
    "trim_end": 0,
    "title": "పాత iPhones ని Apple కావాలనే Slow చేసిందా? 🐢",
    "description": "రెండు వేల పదిహేడు డిసెంబర్‌లో ఆపిల్, బ్యాటరీ అరిగిన ఐఫోన్లలో అకస్మాత్తు షట్‌డౌన్ ఆపడానికి గరిష్ఠ వేగం తగ్గించినట్టు ఒప్పుకుంది. తర్వాత అమెరికా క్లాస్ యాక్షన్‌లో ఐదు వందల మిలియన్ డాలర్ల వరకు, ముప్పై నాలుగు రాష్ట్రాలకు నూట పదమూడు మిలియన్ డాలర్ల సెటిల్‌మెంట్.\nSources: Batterygate https://en.wikipedia.org/wiki/Batterygate\n\n#dileepexplains #shorts #telugufacts #edgyfacts #curiosity",
@@ -92,8 +92,7 @@
     "ఐఫోన్",
     "ఆపిల్"
    ],
-   "comment": "బ్యాటరీ మారిస్తే నీ ఫోన్ మళ్లీ వేగంగా పనిచేయొచ్చు, ఎప్పుడైనా ట్రై చేశావా?",
-   "pending": true
+   "comment": "బ్యాటరీ మారిస్తే నీ ఫోన్ మళ్లీ వేగంగా పనిచేయొచ్చు, ఎప్పుడైనా ట్రై చేశావా?"
   },
   {
    "id": "dark_skin_sunscreen_te",
