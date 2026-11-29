@@ -6,6 +6,8 @@
 # 29 Nov 2026 (owner changes captions to a new hook style): a Reel ALSO counts as posted when its queue id is in data/ig/posted_<lang>.json
 # (queue id -> Instagram media id, written on the laptop), so a changed caption never makes it post again. DRY runs also list the
 # account's posted Reels (POSTED_MEDIA lines: media id, permalink, first caption line) so the laptop can keep that map complete.
+# A queue item whose caption was changed keeps its earlier first lines in "prev_first" (written by ig_queue.py / retitle apply.py);
+# those count as posted too, so Reels posted after the last posted_<lang>.json snapshot are safe as well.
 # (29 Nov probe: POST /{media-id} caption -> '(#3) Unknown method' - the API cannot edit a published caption; owner edits by hand.)
 # Logs show only channel, time, first caption line and status; never tokens or links.
 import json, os, sys, time, urllib.parse, urllib.request, urllib.error
@@ -42,7 +44,8 @@ for _ in range(5):
 q = json.load(open(f"data/ig/queue_{lang}.json", encoding="utf-8"))["items"]
 _pm = f"data/ig/posted_{lang}.json"                       # 29 Nov: queue id -> media id of every Reel already posted
 posted_ids = json.load(open(_pm, encoding="utf-8")).get("items", {}) if os.path.exists(_pm) else {}
-todo = [i for i in q if i["id"] not in posted_ids and i["caption"].split("\n")[0].strip() not in posted]
+todo = [i for i in q if i["id"] not in posted_ids and i["caption"].split("\n")[0].strip() not in posted
+        and not any(f.strip() in posted for f in i.get("prev_first", []))]   # 29 Nov: earlier first lines of a changed caption count too
 log(f"queue {len(q)}, already posted {len(q) - len(todo)}, left {len(todo)}")
 done = 0
 for it in todo:
