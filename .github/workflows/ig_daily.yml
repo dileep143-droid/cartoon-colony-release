@@ -1,43 +1,166 @@
 name: ig-daily
 
 # Dileep Explains -> Instagram Reels (26 Nov 2026), same design as shorts-daily (YouTube).
-# Daily timer ON (owner approved 26 Nov 2026): 1 Reel per account at ~08:07, 12:37, 15:37, 18:37, 21:07 IST = 5 a day each (off the top of the hour: GitHub drops busy-minute schedules).
+# 29 Nov 2026 (owner): GitHub timers ran 6-12 h late, so Reels went out at night (28 Nov: 16:19, 21:37, 23:42, 02:22, 03:43 IST).
+# Now ONE run starts around midnight IST and waits on GitHub until each slot: 08:07, 12:37, 15:37, 18:37, 21:07 IST
+# (1 Reel per account each time = 5 a day). The ~02:37 IST timer is only a backup: it exits if tonight's run already exists.
+# A slot more than 150 min late, or after 22:30 IST, is skipped (ig_slot.sh) - the Reel stays in the queue, never a night post.
+# Instagram's API cannot schedule Reels, so the waiting happens here (public repo = free minutes; 1 runner waits at a time).
+# Manual run: timer = 1 -> today's remaining slots; timer = 0 -> post per_run Reels right now (old behaviour).
 
 on:
   schedule:
-    - cron: "37 2 * * *"
-    - cron: "7 7 * * *"
-    - cron: "7 10 * * *"
-    - cron: "7 13 * * *"
-    - cron: "37 15 * * *"
+    - cron: "37 18 * * *"   # 00:07 IST
+    - cron: "7 21 * * *"    # 02:37 IST backup
   workflow_dispatch:
     inputs:
-      langs:   { description: 'JSON list of accounts', required: false, default: '["te","hi","en"]' }
+      langs:   { description: 'accounts, space separated', required: false, default: 'te hi en' }
       dry:     { description: '1 = test (no posting); 0 = REAL posting', required: false, default: '1' }
-      per_run: { description: 'Reels to post per account in this run', required: false, default: '1' }
+      per_run: { description: 'Reels per account (timer = 0 only)', required: false, default: '1' }
+      timer:   { description: '1 = wait for today slots; 0 = post now', required: false, default: '0' }
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  DRY: ${{ github.event_name == 'schedule' && '0' || inputs.dry }}
+  LANGS: ${{ inputs.langs || 'te hi en' }}
 
 jobs:
-  post:
+
+  gate:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
-    strategy:
-      fail-fast: false
-      matrix:
-        lang: ${{ fromJSON(inputs.langs != '' && inputs.langs || '["te","hi","en"]') }}
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.g.outputs.skip }}
+    steps:
+      - id: g
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SKIP=0
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            SINCE=$(date -u -d "$(TZ=Asia/Kolkata date +%F) 00:00 +0530" +%Y-%m-%dT%H:%M:%SZ)
+            N=$(gh run list -R "${{ github.repository }}" -w ig_daily.yml --event schedule --created ">=$SINCE" --json databaseId --jq length 2>/dev/null || echo 0)
+            echo "timer runs since IST midnight: $N"
+            if [ "$N" -gt 1 ]; then SKIP=1; echo "RESULT tonight's run already exists - backup timer exits"; fi
+          fi
+          echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
+
+  wait0:   # until 03:00 IST (one GitHub job may run at most 6 h)
+    needs: gate
+    if: needs.gate.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.timer == '1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - run: |
+          T=$(date -d "$(TZ=Asia/Kolkata date +%F) 03:00 +0530" +%s); N=$(date +%s)
+          if [ "$N" -lt "$T" ]; then echo "sleeping $(( (T-N)/60 )) min"; sleep $((T-N)); fi
+
+  slot1:   # 08:07 IST
+    needs: [gate, wait0]
+    if: always() && needs.gate.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.timer == '1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q boto3
-      - name: Instagram ${{ matrix.lang }}
-        env:
+      - env:
           IG_TE: ${{ secrets.IG_TE }}
           IG_HI: ${{ secrets.IG_HI }}
           IG_EN: ${{ secrets.IG_EN }}
           CF_R2_ENDPOINT: ${{ secrets.CF_R2_ENDPOINT }}
           CF_R2_ACCESS_KEY_ID: ${{ secrets.CF_R2_ACCESS_KEY_ID }}
           CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
-          DRY: ${{ github.event_name == 'schedule' && '0' || inputs.dry }}
+        run: bash ig_slot.sh 08:07
+
+  slot2:   # 12:37 IST
+    needs: [gate, slot1]
+    if: always() && needs.gate.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.timer == '1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q boto3
+      - env:
+          IG_TE: ${{ secrets.IG_TE }}
+          IG_HI: ${{ secrets.IG_HI }}
+          IG_EN: ${{ secrets.IG_EN }}
+          CF_R2_ENDPOINT: ${{ secrets.CF_R2_ENDPOINT }}
+          CF_R2_ACCESS_KEY_ID: ${{ secrets.CF_R2_ACCESS_KEY_ID }}
+          CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
+        run: bash ig_slot.sh 12:37
+
+  slot3:   # 15:37 IST
+    needs: [gate, slot2]
+    if: always() && needs.gate.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.timer == '1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q boto3
+      - env:
+          IG_TE: ${{ secrets.IG_TE }}
+          IG_HI: ${{ secrets.IG_HI }}
+          IG_EN: ${{ secrets.IG_EN }}
+          CF_R2_ENDPOINT: ${{ secrets.CF_R2_ENDPOINT }}
+          CF_R2_ACCESS_KEY_ID: ${{ secrets.CF_R2_ACCESS_KEY_ID }}
+          CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
+        run: bash ig_slot.sh 15:37
+
+  slot4:   # 18:37 IST
+    needs: [gate, slot3]
+    if: always() && needs.gate.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.timer == '1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q boto3
+      - env:
+          IG_TE: ${{ secrets.IG_TE }}
+          IG_HI: ${{ secrets.IG_HI }}
+          IG_EN: ${{ secrets.IG_EN }}
+          CF_R2_ENDPOINT: ${{ secrets.CF_R2_ENDPOINT }}
+          CF_R2_ACCESS_KEY_ID: ${{ secrets.CF_R2_ACCESS_KEY_ID }}
+          CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
+        run: bash ig_slot.sh 18:37
+
+  slot5:   # 21:07 IST
+    needs: [gate, slot4]
+    if: always() && needs.gate.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.timer == '1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q boto3
+      - env:
+          IG_TE: ${{ secrets.IG_TE }}
+          IG_HI: ${{ secrets.IG_HI }}
+          IG_EN: ${{ secrets.IG_EN }}
+          CF_R2_ENDPOINT: ${{ secrets.CF_R2_ENDPOINT }}
+          CF_R2_ACCESS_KEY_ID: ${{ secrets.CF_R2_ACCESS_KEY_ID }}
+          CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
+        run: bash ig_slot.sh 21:07
+
+  now:   # manual run with timer = 0: post right away (old behaviour)
+    if: github.event_name == 'workflow_dispatch' && inputs.timer != '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q boto3
+      - env:
+          IG_TE: ${{ secrets.IG_TE }}
+          IG_HI: ${{ secrets.IG_HI }}
+          IG_EN: ${{ secrets.IG_EN }}
+          CF_R2_ENDPOINT: ${{ secrets.CF_R2_ENDPOINT }}
+          CF_R2_ACCESS_KEY_ID: ${{ secrets.CF_R2_ACCESS_KEY_ID }}
+          CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
           PER_RUN: ${{ inputs.per_run || '1' }}
         run: |
-          case "${{ matrix.lang }}" in te) V=IG_TE;; hi) V=IG_HI;; en) V=IG_EN;; *) echo "unknown"; exit 1;; esac
-          if [ -z "${!V}" ]; then echo "RESULT ${{ matrix.lang }} no token yet (secret $V empty) - skipped"; exit 0; fi
-          IG_TOKEN="${!V}" python ig_daily.py ${{ matrix.lang }}
+          for L in $LANGS; do
+            case "$L" in te) V=IG_TE;; hi) V=IG_HI;; en) V=IG_EN;; *) continue;; esac
+            if [ -z "${!V}" ]; then echo "RESULT $L no token"; continue; fi
+            IG_TOKEN="${!V}" python ig_daily.py "$L" || echo "RESULT $L failed"
+          done
