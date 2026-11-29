@@ -45,6 +45,8 @@ posted_ids = json.load(open(_pm, encoding="utf-8")).get("items", {}) if os.path.
 todo = [i for i in q if i["id"] not in posted_ids and i["caption"].split("\n")[0].strip() not in posted]
 if DRY and os.path.exists("data/ig/caption_probe.json"):   # 29 Nov: can the API edit a published Reel's caption? (try, then read back)
     for mid, cap in json.load(open("data/ig/caption_probe.json", encoding="utf-8")).get(lang, {}).items():
+        if cap == "__SAME__":                                  # no-op probe: re-send the caption it already has
+            cap = call("GET", f"/{mid}", {"fields": "caption"}).get("caption") or ""
         try: res = call("POST", f"/{mid}", {"caption": cap})
         except Exception as e: res = str(e)[:160]
         try: now = (call("GET", f"/{mid}", {"fields": "caption"}).get("caption") or "")
