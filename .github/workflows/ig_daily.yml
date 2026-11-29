@@ -2,8 +2,8 @@ name: ig-daily
 
 # Dileep Explains -> Instagram Reels (26 Nov 2026), same design as shorts-daily (YouTube).
 # 29 Nov 2026 (owner): GitHub timers ran 6-12 h late, so Reels went out at night (28 Nov: 16:19, 21:37, 23:42, 02:22, 03:43 IST).
-# Now ONE run starts around midnight IST and waits on GitHub until each slot: 08:07, 12:37, 15:37, 18:37, 21:07 IST
-# (1 Reel per account each time = 5 a day). The ~02:37 IST timer is only a backup: it exits if tonight's run already exists.
+# Now ONE run starts around midnight IST and waits on GitHub until each slot: 08:07, 10:37, 13:07, 15:37, 18:07, 21:07 IST
+# (1 Reel per account each time = 6 a day, owner 29 Nov). The ~02:37 IST timer is only a backup: it exits if tonight's run already exists.
 # A slot more than 150 min late, or after 22:30 IST, is skipped (ig_slot.sh) - the Reel stays in the queue, never a night post.
 # Instagram's API cannot schedule Reels, so the waiting happens here (public repo = free minutes; 1 runner waits at a time).
 # Manual run: timer = 1 -> today's remaining slots; timer = 0 -> post per_run Reels right now (old behaviour).
@@ -18,6 +18,7 @@ on:
       dry:     { description: '1 = test (no posting); 0 = REAL posting', required: false, default: '1' }
       per_run: { description: 'Reels per account (timer = 0 only)', required: false, default: '1' }
       timer:   { description: '1 = wait for today slots; 0 = post now', required: false, default: '0' }
+      skip_before: { description: 'timer = 1 only: skip slots before this IST time, e.g. 13:00', required: false, default: '' }
 
 permissions:
   contents: read
@@ -26,6 +27,7 @@ permissions:
 env:
   DRY: ${{ github.event_name == 'schedule' && '0' || inputs.dry }}
   LANGS: ${{ inputs.langs || 'te hi en' }}
+  SKIP_BEFORE: ${{ inputs.skip_before }}
 
 jobs:
 
@@ -75,7 +77,7 @@ jobs:
           CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
         run: bash ig_slot.sh 08:07
 
-  slot2:   # 12:37 IST
+  slot2:   # 10:37 IST
     needs: [gate, slot1]
     if: always() && needs.gate.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.timer == '1')
     runs-on: ubuntu-latest
@@ -90,10 +92,27 @@ jobs:
           CF_R2_ENDPOINT: ${{ secrets.CF_R2_ENDPOINT }}
           CF_R2_ACCESS_KEY_ID: ${{ secrets.CF_R2_ACCESS_KEY_ID }}
           CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
-        run: bash ig_slot.sh 12:37
+        run: bash ig_slot.sh 10:37
 
-  slot3:   # 15:37 IST
+  slot3:   # 13:07 IST
     needs: [gate, slot2]
+    if: always() && needs.gate.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.timer == '1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q boto3
+      - env:
+          IG_TE: ${{ secrets.IG_TE }}
+          IG_HI: ${{ secrets.IG_HI }}
+          IG_EN: ${{ secrets.IG_EN }}
+          CF_R2_ENDPOINT: ${{ secrets.CF_R2_ENDPOINT }}
+          CF_R2_ACCESS_KEY_ID: ${{ secrets.CF_R2_ACCESS_KEY_ID }}
+          CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
+        run: bash ig_slot.sh 13:07
+
+  slot4:   # 15:37 IST
+    needs: [gate, slot3]
     if: always() && needs.gate.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.timer == '1')
     runs-on: ubuntu-latest
     timeout-minutes: 340
@@ -109,8 +128,8 @@ jobs:
           CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
         run: bash ig_slot.sh 15:37
 
-  slot4:   # 18:37 IST
-    needs: [gate, slot3]
+  slot5:   # 18:07 IST
+    needs: [gate, slot4]
     if: always() && needs.gate.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.timer == '1')
     runs-on: ubuntu-latest
     timeout-minutes: 340
@@ -124,10 +143,10 @@ jobs:
           CF_R2_ENDPOINT: ${{ secrets.CF_R2_ENDPOINT }}
           CF_R2_ACCESS_KEY_ID: ${{ secrets.CF_R2_ACCESS_KEY_ID }}
           CF_R2_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
-        run: bash ig_slot.sh 18:37
+        run: bash ig_slot.sh 18:07
 
-  slot5:   # 21:07 IST
-    needs: [gate, slot4]
+  slot6:   # 21:07 IST
+    needs: [gate, slot5]
     if: always() && needs.gate.outputs.skip != '1' && (github.event_name == 'schedule' || inputs.timer == '1')
     runs-on: ubuntu-latest
     timeout-minutes: 340
