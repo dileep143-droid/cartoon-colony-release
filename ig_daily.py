@@ -5,8 +5,8 @@
 # starts with the same first caption line. Official Instagram API (Instagram Login): container -> wait FINISHED -> publish.
 # 29 Nov 2026 (owner changes captions to a new hook style): a Reel ALSO counts as posted when its queue id is in data/ig/posted_<lang>.json
 # (queue id -> Instagram media id, written on the laptop), so a changed caption never makes it post again. DRY runs also list the
-# account's posted Reels (POSTED_MEDIA lines: media id, permalink, first caption line) so the laptop can keep that map complete, and try
-# the caption edits in data/ig/caption_probe.json (media id -> caption), reading the caption back to see if the API really changed it.
+# account's posted Reels (POSTED_MEDIA lines: media id, permalink, first caption line) so the laptop can keep that map complete.
+# (29 Nov probe: POST /{media-id} caption -> '(#3) Unknown method' - the API cannot edit a published caption; owner edits by hand.)
 # Logs show only channel, time, first caption line and status; never tokens or links.
 import json, os, sys, time, urllib.parse, urllib.request, urllib.error
 import boto3
@@ -43,15 +43,6 @@ q = json.load(open(f"data/ig/queue_{lang}.json", encoding="utf-8"))["items"]
 _pm = f"data/ig/posted_{lang}.json"                       # 29 Nov: queue id -> media id of every Reel already posted
 posted_ids = json.load(open(_pm, encoding="utf-8")).get("items", {}) if os.path.exists(_pm) else {}
 todo = [i for i in q if i["id"] not in posted_ids and i["caption"].split("\n")[0].strip() not in posted]
-if DRY and os.path.exists("data/ig/caption_probe.json"):   # 29 Nov: can the API edit a published Reel's caption? (try, then read back)
-    for mid, cap in json.load(open("data/ig/caption_probe.json", encoding="utf-8")).get(lang, {}).items():
-        if cap == "__SAME__":                                  # no-op probe: re-send the caption it already has
-            cap = call("GET", f"/{mid}", {"fields": "caption"}).get("caption") or ""
-        try: res = call("POST", f"/{mid}", {"caption": cap})
-        except Exception as e: res = str(e)[:160]
-        try: now = (call("GET", f"/{mid}", {"fields": "caption"}).get("caption") or "")
-        except Exception as e: now = "read failed " + str(e)[:80]
-        log("CAPTION_PROBE", mid, "| API answer:", str(res)[:160], "| caption changed:", now.strip() == cap.strip(), "| first line now:", now.split("\n")[0][:70])
 log(f"queue {len(q)}, already posted {len(q) - len(todo)}, left {len(todo)}")
 done = 0
 for it in todo:
