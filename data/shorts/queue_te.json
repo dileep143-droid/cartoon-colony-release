@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-11-30 06:57",
+ "updated": "2026-11-30 07:26",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -187,29 +187,6 @@
    "comment": "నీ కళ్ల కింద నలుపుకి కారణం ఏది అనుకుంటున్నావు?"
   },
   {
-   "id": "fever_chills_explained_te",
-   "topic": "fever_chills_explained",
-   "part": 0,
-   "group": "fever_chills_explained",
-   "r2": "s2work/shorts1/out/sh_fever_chills_explained_te.mp4",
-   "size": 0,
-   "trim_end": 0,
-   "title": "Fever లో ఒళ్లు కాలుతున్నా చలి ఎందుకు? 🥶",
-   "description": "జ్వరంలో మెదడులోని హైపోథాలమస్ ఒంటి వేడి లెక్కను పెంచుతుంది; మామూలు వేడి తక్కువగా అనిపించి, కండరాలు వణుకుతాయి, చర్మం రక్తనాళాలు ముడుచుకుంటాయి - అదే చలి. చాలా క్రిములు ఎక్కువ వేడిలో అంత బాగా పెరగలేవు. ఇది వైద్య సలహా కాదు.\nSources: Wikipedia: Fever https://en.wikipedia.org/wiki/Fever\n\n#dileepexplains #shorts #telugufacts #edgyfacts #curiosity",
-   "tags": [
-    "fever chills reason",
-    "why shivering in fever",
-    "hypothalamus fever",
-    "body temperature",
-    "health facts",
-    "telugu health",
-    "జ్వరం",
-    "చలి జ్వరం"
-   ],
-   "comment": "జ్వరం వచ్చినప్పుడు నీకు ఎక్కువగా చలి వేస్తుందా, వేడి వేస్తుందా?",
-   "pending": true
-  },
-  {
    "id": "amazon_returns_where_do_they_go_te",
    "topic": "amazon_returns_where_do_they_go",
    "part": 0,
@@ -304,7 +281,7 @@
    "part": 0,
    "group": "fairness_cream_mercury",
    "r2": "s2work/shorts1/out/sh_fairness_cream_mercury_te.mp4",
-   "size": 0,
+   "size": 30099513,
    "trim_end": 0,
    "title": "Fairness Cream లో Mercury ఉంటుందా? ⚠️",
    "description": "ప్రపంచ ఆరోగ్య సంస్థ: కొన్ని చట్టవిరుద్ధమైన స్కిన్ లైటెనింగ్ క్రీముల్లో మెర్క్యురీ ఉంటుంది; ఇవి ప్రమాదకరం, చాలా దేశాల్లో నిషేధం. ఈ మెర్క్యురీ కిడ్నీలకు హాని చేయగలదు - మూత్రంలో ప్రొటీన్ నుంచి కిడ్నీ ఫెయిల్యూర్ వరకు. ఇది వైద్య సలహా కాదు.\nSources: WHO: Mercury and health https://www.who.int/news-room/fact-sheets/detail/mercury-and-health\n\n#dileepexplains #shorts #telugufacts #edgyfacts #curiosity",
@@ -318,8 +295,7 @@
     "telugu health",
     "ఫెయిర్‌నెస్ క్రీమ్"
    ],
-   "comment": "నువ్వు క్రీమ్ కొనేటప్పుడు లేబుల్ చదువుతావా?",
-   "pending": true
+   "comment": "నువ్వు క్రీమ్ కొనేటప్పుడు లేబుల్ చదువుతావా?"
   },
   {
    "id": "dragonfly_360_eyes_hunter_te",
@@ -327,7 +303,7 @@
    "part": 0,
    "group": "dragonfly_360_eyes_hunter",
    "r2": "s2work/shorts1/out/sh_dragonfly_360_eyes_hunter_te.mp4",
-   "size": 0,
+   "size": 46285503,
    "trim_end": 0,
    "title": "సింహం కాదు, Best Hunter తూనీగ! 🎯",
    "description": "తూనీగ పెద్ద కళ్లతో దాదాపు చుట్టూ చూడగలదు; దాని ప్రత్యేక నాడీ కణాలు వేటను గురిపెట్టి, అది వెళ్లే దారిని ముందే ఊహిస్తాయి. అందుకే గాల్లో దాదాపు తొంభై ఐదు శాతం వేటల్లో సక్సెస్ - పెద్ద పిల్లి జాతి వేటగాళ్ల కంటే చాలా ఎక్కువ.\nSources: PNAS 2013 (Gonzalez-Bellido et al.), dragonfly prey interception https://pubmed.ncbi.nlm.nih.gov/23213224/\nEarthSky: dragonflies https://earthsky.org/earth/dragonflies-lifeform-of-the-week/\n\n#dileepexplains #shorts #telugufacts #edgyfacts #curiosity",
@@ -341,8 +317,7 @@
     "telugu facts",
     "తూనీగ"
    ],
-   "comment": "నువ్వు చిన్నప్పుడు తూనీగను పట్టుకోవడానికి ఎప్పుడైనా ట్రై చేశావా?",
-   "pending": true
+   "comment": "నువ్వు చిన్నప్పుడు తూనీగను పట్టుకోవడానికి ఎప్పుడైనా ట్రై చేశావా?"
   },
   {
    "id": "body_donation_what_happens_te",
@@ -350,7 +325,7 @@
    "part": 0,
    "group": "body_donation_what_happens",
    "r2": "s2work/shorts1/out/sh_body_donation_what_happens_te.mp4",
-   "size": 0,
+   "size": 33899170,
    "trim_end": 0,
    "title": "Body Donate చేస్తే ఆ శరీరం ఏం అవుతుంది? 🏥",
    "description": "దానం చేసిన శరీరాన్ని పాడవకుండా భద్రపరిచి ఫార్మలిన్‌లో ఉంచుతారు; వైద్య విద్యార్థులు దాదాపు ఒక సంవత్సరం దాని మీద శరీర నిర్మాణం నేర్చుకుంటారు. తర్వాత మిగిలిన భాగాలను సాధారణంగా దహనం చేస్తారు, కుటుంబానికి సాధారణంగా అస్థికలు రావు. నియమాలు కాలేజీని బట్టి మారుతాయి.\nSources: ThePrint: more Indians seeking moksha through science https://theprint.in/ground-reports/more-indians-are-seeking-moksha-through-science-medical-colleges-have-surplus-corpses-now/1816068\n\n#dileepexplains #shorts #telugufacts #edgyfacts #curiosity",
@@ -364,8 +339,7 @@
     "శరీర దానం",
     "దేహదానం"
    ],
-   "comment": "నువ్వు శరీర దానం గురించి ఎప్పుడైనా ఆలోచించావా?",
-   "pending": true
+   "comment": "నువ్వు శరీర దానం గురించి ఎప్పుడైనా ఆలోచించావా?"
   },
   {
    "id": "supermoon_tonight_te",
