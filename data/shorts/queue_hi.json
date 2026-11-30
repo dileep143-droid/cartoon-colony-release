@@ -1,6 +1,6 @@
 {
  "lang": "hi",
- "updated": "2026-11-30 07:26",
+ "updated": "2026-11-30 07:35",
  "items": [
   {
    "id": "crow_remembers_faces_years_hi",
@@ -22,7 +22,7 @@
     "hindi facts",
     "कौआ"
    ],
-   "comment": "क्या आपने कभी कौओं को किसी एक इंसान पर झुंड में चिल्लाते देखा है?"
+   "comment": "क्या आपने कभी कौओं को किसी एक इंसान पर झुंड में चिल्लाते देखा है? कमेंट में बताइए."
   },
   {
    "id": "dead_satellites_graveyard_orbit_hi",
@@ -43,29 +43,7 @@
     "space facts",
     "hindi facts"
    ],
-   "comment": "क्या आपने सोचा था कि आसमान में satellites का कब्रिस्तान भी होता है?"
-  },
-  {
-   "id": "cash_value_500_note_hi",
-   "topic": "cash_value_500_note",
-   "part": 0,
-   "group": "cash_value_500_note",
-   "r2": "s2work/shorts1/out/sh_cash_value_500_note_hi.mp4",
-   "size": 35485566,
-   "trim_end": 0,
-   "title": "देश के Cash की 85% Value सिर्फ ₹500 के Note में! 😳",
-   "description": "RBI Annual Report: March दो हज़ार छब्बीस के आखिर तक चलन में मौजूद notes की value का पचासी दशमलव पाँच percent और गिनती का इकतालीस दशमलव दो percent पाँच सौ के notes हैं.\nSources: RBI Annual Report https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1468\n\n#dileepexplains #shorts #hindifacts #edgyfacts #curiosity",
-   "tags": [
-    "500 rupee note",
-    "currency in circulation india",
-    "rbi annual report",
-    "2000 note withdrawn",
-    "cash facts india",
-    "money facts",
-    "hindi facts",
-    "पाँच सौ का नोट"
-   ],
-   "comment": "अभी आपके wallet में पाँच सौ के कितने notes हैं?"
+   "comment": "क्या आपने सोचा था कि आसमान में satellites का कब्रिस्तान भी होता है? कमेंट में बताइए."
   },
   {
    "id": "apple_slowed_old_iphones_hi",
@@ -86,7 +64,7 @@
     "tech facts",
     "hindi tech"
    ],
-   "comment": "battery बदलने से phone फिर तेज़ चल सकता है, आपने कभी try किया?"
+   "comment": "battery बदलने से phone फिर तेज़ चल सकता है, आपने कभी try किया? कमेंट में बताइए."
   },
   {
    "id": "dark_skin_sunscreen_hi",
@@ -107,7 +85,7 @@
     "hindi facts",
     "सनस्क्रीन"
    ],
-   "comment": "आप रोज़ sunscreen लगाते हो या नहीं?"
+   "comment": "आप रोज़ sunscreen लगाते हैं या नहीं? कमेंट में बताइए."
   },
   {
    "id": "ants_per_human_estimate_hi",
@@ -129,7 +107,7 @@
     "hindi facts",
     "चींटियाँ"
    ],
-   "comment": "घर में चींटियाँ आएँ, तो आप सबसे पहले क्या करते हो?"
+   "comment": "घर में चींटियाँ आएँ, तो आप सबसे पहले क्या करते हैं? कमेंट में बताइए."
   },
   {
    "id": "chocolate_pimples_hi",
@@ -151,7 +129,7 @@
     "hindi health",
     "पिंपल्स"
    ],
-   "comment": "आपको pimple हो, तो आप किस खाने को दोष देते हो?"
+   "comment": "आपको pimple हो, तो आप किस खाने को दोष देते हैं? कमेंट में बताइए."
   },
   {
    "id": "dark_circles_not_only_sleep_hi",
@@ -173,7 +151,7 @@
     "hindi health",
     "डार्क सर्कल"
    ],
-   "comment": "आपके dark circles की वजह आपको क्या लगती है?"
+   "comment": "आपके dark circles की वजह आपको क्या लगती है? कमेंट में बताइए."
   },
   {
    "id": "supermoon_tonight_hi",
