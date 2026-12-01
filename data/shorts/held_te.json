@@ -91,29 +91,6 @@
    "comment": "జైల్లో పార్టీకి అనుమతి ఎలా ఇచ్చారని మీకు అనిపిస్తోంది? కామెంట్‌లో చెప్పండి"
   },
   {
-   "id": "dandruff_fungus_te",
-   "topic": "dandruff_fungus",
-   "part": 0,
-   "group": "dandruff_fungus",
-   "r2": "s2work/shorts1/out/sh_dandruff_fungus_te.mp4",
-   "size": 48837963,
-   "trim_end": 0,
-   "title": "Dandruff అసలు ఒక Fungus వల్లేనా? 🦠",
-   "description": "క్లీవ్‌ల్యాండ్ క్లినిక్: మలసీజియా అనే ఈస్ట్ అందరి తల చర్మం మీద ఉంటుంది; అది తలలోని జిడ్డును ఒక ఫ్యాటీ యాసిడ్‌గా మారుస్తుంది. దానికి స్పందించే చర్మంలో దురద, పొట్టు వస్తాయి - తల మీద దాన్నే చుండ్రు అంటారు. ఇది వైద్య సలహా కాదు.\nSources: Cleveland Clinic: Seborrheic dermatitis https://my.clevelandclinic.org/health/diseases/14403-seborrheic-dermatitis\n\n#dileepexplains #shorts #telugufacts #edgyfacts #curiosity",
-   "tags": [
-    "dandruff reason",
-    "dandruff fungus",
-    "malassezia",
-    "itchy scalp",
-    "hair care",
-    "health facts",
-    "telugu health",
-    "చుండ్రు",
-    "తల దురద"
-   ],
-   "comment": "మీకు చుండ్రు ఎక్కువగా ఏ కాలంలో వస్తుంది? కామెంట్‌లో చెప్పండి"
-  },
-  {
    "id": "farmer_got_train_court_te",
    "topic": "farmer_got_train_court",
    "part": 0,
@@ -1714,35 +1691,6 @@
     "తెలుగు facts"
    ],
    "comment": "మైనస్ ముప్పై ఐదు చలిలో మీరు ఒక్క రోజు ఉండగలరా?"
-  },
-  {
-   "id": "atm_notes_te",
-   "topic": "atm_notes",
-   "part": 0,
-   "group": "atm_notes",
-   "r2": "s2work/shorts1/out/sh_atm_notes_te.mp4",
-   "size": 70470161,
-   "trim_end": 0,
-   "title": "ATM రెండు notes కలిపి ఎందుకు ఇవ్వదు?",
-   "description": "ATM లోపల notes సాధారణంగా నాలుగు cassettes లో ఉంటాయి. Roller ఒక్కో note లాగుతుంది, sensor ప్రతి note మందం చూస్తుంది; రెండు అతుక్కుని వస్తే అవి లోపలే reject పెట్టెలో పడతాయి, మీకు రావు. మన దేశంలో సుమారు రెండున్నర లక్షల ATMs ఉన్నాయి (RBI, March 2025).\nSources: RBI data via The Pioneer (2,51,057 ATMs, March 2025) https://dailypioneer.com/india/atm-numbers-dip-in-fy25-as-digital-payments-rise-rbi\nThe News Minute (four cassettes per ATM) https://www.thenewsminute.com/news/it-may-take-atms-three-months-dispense-rs-200-notes-67813\nUS patent 11220409 (single note pick, thickness sensor, purge bin) https://patents.google.com/patent/US11220409B2/en\nUS patent 6648220 (doubles detector) https://patents.google.com/patent/US6648220B1/en\n\n#dileepexplains #shorts #atm #howitworks #everydaytech #telugufacts",
-   "tags": [
-    "how atm works",
-    "atm cash dispenser",
-    "why atm never gives extra note",
-    "atm notes stuck together",
-    "atm cassette",
-    "atm thickness sensor",
-    "atm reject bin",
-    "how atm counts notes",
-    "atm machine inside",
-    "everyday technology",
-    "how it works",
-    "telugu facts",
-    "ఏటీఎం ఎలా పనిచేస్తుంది",
-    "ఏటీఎం నోట్లు",
-    "టెక్నాలజీ ఫ్యాక్ట్స్"
-   ],
-   "comment": "మీరు ATM నుంచి డబ్బులు తీసుకున్నాక మళ్ళీ లెక్కపెడతారా?"
   },
   {
    "id": "birds_wire_te",
