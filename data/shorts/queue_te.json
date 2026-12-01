@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-12-01 12:45",
+ "updated": "2026-12-01 12:55",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -548,6 +548,36 @@
     "సైన్స్ నిజాలు"
    ],
    "comment": "మీ ఇంట్లో ఇప్పటికీ మట్టి కుండ వాడుతున్నారా? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "panama_locks_te",
+   "topic": "panama_locks",
+   "part": 0,
+   "group": "panama_locks",
+   "r2": "s2work/shorts1/out/sh_panama_locks_te.mp4",
+   "size": 72539442,
+   "trim_end": 0,
+   "title": "కొండ ఎక్కే పెద్ద Ship: Panama Canal నీటి మెట్లు",
+   "description": "Panama Canal లో పెద్ద ships సముద్రం కంటే సుమారు ఇరవై ఆరు మీటర్లు ఎత్తులో ఉన్న Gatun Lake వరకు నీటి మెట్ల (locks) మీద ఎక్కి మళ్ళీ దిగుతాయి. ఇక్కడ ఒక్క pump కూడా లేదు - lake నీళ్ళు గోడల లోపల tunnels గుండా, నేల రంధ్రాల నుంచి తమంతట తామే వచ్చి ship ని పైకి తేలుస్తాయి.\nSources: Panama Canal Authority (design of the locks) https://pancanal.com/en/design-of-the-locks/\nASME https://www.asme.org/topics-resources/content/panama-canal-expands-to-meet-demand\nAl Jazeera, 8 Sep 2026 https://aljazeera.com/news/2026/9/8/panama-canal-may-cut-ship-traffic-further-as-el-nio-strengthens\n\n#dileepexplains #shorts #panamacanal #megaprojects #engineering #telugufacts",
+   "tags": [
+    "panama canal",
+    "panama canal locks",
+    "how panama canal works",
+    "canal locks",
+    "gatun locks",
+    "gatun lake",
+    "ship climbs hill",
+    "no pumps gravity",
+    "mega projects",
+    "engineering wonders",
+    "toughest mega projects",
+    "telugu facts",
+    "పనామా కాలువ",
+    "నీటి మెట్లు",
+    "ఇంజనీరింగ్ అద్భుతం",
+    "పెద్ద ship"
+   ],
+   "comment": "తర్వాత ఏ mega project గురించి వినాలని ఉంది?"
   },
   {
    "id": "note_lines_te",
