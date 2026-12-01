@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-12-01 14:46",
+ "updated": "2026-12-01 14:56",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -468,6 +468,37 @@
     "భారత్ వింతలు"
    ],
    "comment": "India లో మీరు చూడాలనుకునే ఒక అద్భుతమైన చోటు ఏది? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "birds_wire_te",
+   "topic": "birds_wire",
+   "part": 0,
+   "group": "birds_wire",
+   "r2": "s2work/shorts1/out/sh_birds_wire_te.mp4",
+   "size": 64713934,
+   "trim_end": 0,
+   "title": "Current తీగ మీద పక్షులకి shock ఎందుకు రాదు?",
+   "description": "కాకి రెండు కాళ్ళూ ఒకే తీగ మీద ఉంటాయి, రెండిట్లో ఒత్తిడి ఒకటే - అందుకే దాని ఒంట్లోంచి current పారదు, తీగ మీదే ముందుకు వెళ్ళిపోతుంది. ఒకే ఎత్తులో ఉన్న రెండు నీళ్ళ tank ల మధ్య నీళ్ళు పారనట్టే. రెండు తీగల్ని గానీ, తీగని స్తంభాన్ని గానీ ఒకేసారి తాకితేనే దారి తెరుచుకుంటుంది - అందుకే పెద్ద రెక్కల రాబందులు అప్పుడప్పుడు shock తింటాయి.\nSources: MIT School of Engineering (Ask an Engineer: birds on power lines) https://engineering.mit.edu/ask-an-engineer/how-do-birds-sit-on-high-voltage-power-lines-without-getting-electrocuted\nUniv. of Illinois Physics Van (birds on high voltage lines) https://van.physics.illinois.edu/ask/listing/1341\nHamal et al. 2023, Ecology and Evolution (bird electrocution on power lines) https://pmc.ncbi.nlm.nih.gov/articles/PMC10166672\n\n#dileepexplains #shorts #birdsonwire #everydayscience #electricity #telugufacts",
+   "tags": [
+    "why birds dont get shocked",
+    "birds on power lines",
+    "birds on electric wire",
+    "voltage difference",
+    "how electricity flows",
+    "current path",
+    "crows on wire",
+    "why birds sit on wires",
+    "electric wire science",
+    "everyday science",
+    "physics shorts",
+    "science explained",
+    "telugu facts",
+    "కరెంట్ తీగ",
+    "పక్షులు షాక్",
+    "కాకులు తీగ మీద",
+    "సైన్స్ ఫ్యాక్ట్స్"
+   ],
+   "comment": "మీ వీధిలో తీగల మీద ఎక్కువగా ఏ పక్షులు కూర్చుంటాయి?"
   },
   {
    "id": "vb2_te",
@@ -1216,6 +1247,35 @@
     "జి ఫోర్స్ బ్లాక్ అవుట్"
    ],
    "comment": "మీకు fighter pilot అవ్వాలని ఉందా? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "railway_signal_te",
+   "topic": "railway_signal",
+   "part": 0,
+   "group": "railway_signal",
+   "r2": "s2work/shorts1/out/sh_railway_signal_te.mp4",
+   "size": 73091128,
+   "trim_end": 0,
+   "title": "పొలాల మధ్య train ఎర్ర signal దగ్గర ఎందుకు ఆగుతుంది?",
+   "description": "పట్టాల్ని చిన్న భాగాలుగా విడగొడతారు, ఒక్కో భాగంలో ఒక్క train మాత్రమే ఉండాలి. భాగం మొదట్లో, చివర్లో పట్టాకి బిగించిన పరికరాలు (axle counter) లోపలికి వెళ్ళే, బయటికి వచ్చే చక్రాల జతల్ని లెక్కపెడతాయి; రెండు లెక్కలూ సరిపోతేనే ఆ భాగం ముందున్న signal పసుపు, తర్వాత పచ్చ అవుతుంది.\nSources: Indian Railways IRISET S-1 Basics of Signal Engineering (block working, axle counters, signal aspects) https://cse.iitkgp.ac.in/~chitta/CRR/sigDocs/S1-basics.pdf\nWikipedia (Axle counter) https://en.wikipedia.org/wiki/Axle_counter\nWikipedia (Absolute block signalling) https://en.wikipedia.org/wiki/Absolute_block_signalling\nThePrint (automatic block signalling commissioned, South Coast Railway, Oct 2026) https://theprint.in/india/south-coast-railway-achieves-full-automatic-block-signalling-for-guntakal-raichur-section/3074894/\n\n#dileepexplains #shorts #indianrailways #railwaysignal #trainfacts #telugufacts",
+   "tags": [
+    "why train stops at red signal",
+    "railway signal",
+    "automatic block signalling",
+    "axle counter",
+    "how railway signal works",
+    "indian railways signal",
+    "train stops in middle of nowhere",
+    "block section",
+    "train facts",
+    "railway facts",
+    "everyday science",
+    "telugu facts",
+    "train ఎందుకు ఆగుతుంది",
+    "రైల్వే signal",
+    "రైలు విశేషాలు"
+   ],
+   "comment": "మీ train ఎప్పుడైనా పొలాల మధ్య ఎర్ర signal దగ్గర ఆగిందా?"
   },
   {
    "id": "kabaddi_cant_te",
