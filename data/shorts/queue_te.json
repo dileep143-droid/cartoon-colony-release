@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-12-01 16:17",
+ "updated": "2026-12-01 16:27",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -1215,6 +1215,36 @@
    "comment": "తర్వాత ఏ mega project గురించి వినాలని ఉంది?"
   },
   {
+   "id": "howrah_rivets_te",
+   "topic": "howrah_rivets",
+   "part": 0,
+   "group": "howrah_rivets",
+   "r2": "s2work/shorts1/out/sh_howrah_rivets_te.mp4",
+   "size": 82632995,
+   "trim_end": 0,
+   "title": "Howrah Bridge లో nut, bolt లేకుండా ఎలా నిలబడింది?",
+   "description": "వేడి rivet చల్లారుతూ కుంచించుకుపోయి, రెండు తలలు దగ్గరికి లాగి, ఉక్కు పలకల్ని గట్టిగా నొక్కుతుంది. అలా Kolkata లోని Howrah Bridge ని nut, bolt లేకుండా కలిపారు.\nSources: Wikipedia (Howrah Bridge) https://en.wikipedia.org/wiki/Howrah_Bridge\nIncredible India (Howrah Bridge) https://www.incredibleindia.gov.in/en/west-bengal/kolkata/howrah-bridge\nThe Quint (Howrah Bridge turns 75) https://www.thequint.com/news/india/kolkata-news-howrah-bridge-turns-75-here-is-how-it-was-made\nWikipedia (Rivet) https://en.wikipedia.org/wiki/Rivet\n\n#dileepexplains #shorts #howrahbridge #kolkata #indiafacts #telugufacts",
+   "tags": [
+    "howrah bridge",
+    "howrah bridge no nuts and bolts",
+    "how howrah bridge stands",
+    "rivets",
+    "hot rivet",
+    "riveted bridge",
+    "kolkata bridge",
+    "rabindra setu",
+    "indian engineering",
+    "cantilever bridge",
+    "india facts",
+    "hidden wonders of india",
+    "everyday science",
+    "telugu facts",
+    "Howrah Bridge రహస్యం",
+    "హౌరా బ్రిడ్జ్"
+   ],
+   "comment": "Howrah Bridge మీద మీరు ఎప్పుడైనా నడిచారా?"
+  },
+  {
    "id": "note_lines_te",
    "topic": "note_lines",
    "part": 0,
@@ -2055,6 +2085,36 @@
     "సైన్స్ ఫ్యాక్ట్స్"
    ],
    "comment": "మీరు ఊసరవెల్లిని ఎక్కడ చూశారు?"
+  },
+  {
+   "id": "zojila_tunnel_te",
+   "topic": "zojila_tunnel",
+   "part": 0,
+   "group": "zojila_tunnel",
+   "r2": "s2work/shorts1/out/sh_zojila_tunnel_te.mp4",
+   "size": 91125018,
+   "trim_end": 0,
+   "title": "Zojila: Snow నెలల తరబడి మూసేసే Himalayan Road",
+   "description": "Kashmir నుండి Ladakh కి వెళ్ళే Zojila Pass road ని ప్రతి చలికాలం snow, avalanches నెలల తరబడి మూసేస్తాయి. అందుకే సుమారు పదమూడు km పొడవైన tunnel ని కొండ లోపల నుండి, రెండు వైపుల నుండి drill చేసి blast చేసి, వెంటనే concrete spray చేసి తవ్వుతున్నారు. 2026 జూన్ లో రెండు వైపులూ కలిశాయి; open చేయాలనే target సుమారు 2028.\nSources: News On AIR (9 Jun 2026) https://newsonair.gov.in/zoji-la-tunnel-achieves-final-breakthrough-bringing-all-weather-kashmir-ladakh-connectivity-closer/\nBusiness Today (9 Jun 2026) https://www.businesstoday.in/india/story/zojila-tunnel-breakthrough-the-project-that-could-change-travel-to-ladakh-forever-535789-2026-06-09\nBusiness Today safety explainer (11 Jun 2026) https://www.businesstoday.in/amp/india/story/how-safe-is-zojila-tunnel-from-escape-tunnels-to-scada-systems-know-more-536247-2026-06-11\nKashmir Life (2 Dec 2025) https://kashmirlife.net/zojila-tunnel-nears-breakthrough-after-12-km-excavation-415303/\n\n#dileepexplains #shorts #zojilatunnel #ladakh #kashmir #engineering #telugufacts",
+   "tags": [
+    "zojila tunnel",
+    "zojila pass",
+    "zojila tunnel breakthrough",
+    "kashmir to ladakh tunnel",
+    "all weather road ladakh",
+    "himalayan tunnel",
+    "how tunnels are dug",
+    "drill and blast tunnel",
+    "new austrian tunnelling method",
+    "ventilation shaft",
+    "indian engineering",
+    "toughest mega projects",
+    "telugu facts",
+    "జోజిలా టన్నెల్",
+    "లడఖ్ రోడ్",
+    "ఇంజనీరింగ్ అద్భుతం"
+   ],
+   "comment": "మీరు ఎప్పుడైనా Zojila Pass మీదుగా Ladakh వెళ్ళారా?"
   },
   {
    "id": "tuna_auction_te",
