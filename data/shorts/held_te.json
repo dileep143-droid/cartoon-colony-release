@@ -1173,36 +1173,6 @@
    "comment": "ఏళ్లుగా ఆరని ఇలాంటి మంట గురించి మీరు ఇంకెక్కడైనా విన్నారా?"
   },
   {
-   "id": "shinkansen_quake_te",
-   "topic": "shinkansen_quake",
-   "part": 0,
-   "group": "shinkansen_quake",
-   "r2": "s2work/shorts1/out/sh_shinkansen_quake_te.mp4",
-   "size": 75276582,
-   "trim_end": 0,
-   "title": "భూకంపం కంటే ముందే bullet train ఎలా ఆగుతుంది",
-   "description": "రెండు వేల పదకొండులో Japan లో పెద్ద భూకంపం వచ్చినప్పుడు bullet trains పరుగెడుతున్నాయి, కానీ ఒక్క ప్రయాణికుడికీ దెబ్బ తగల్లేదు. భూకంపం ముందు ఒక వేగమైన బలహీనమైన అల (P-wave) పంపుతుంది - సముద్రం ఒడ్డున, పట్టాల పక్కన ఉండే యంత్రాలు దాన్ని పట్టేస్తాయి, current ఆగిపోతుంది, emergency brakes పడతాయి. మన Mumbai-Ahmedabad bullet train లో కూడా ఇదే system plan చేశారు (2026 నాటికి).\nSources: The World (2025) https://theworld.org/stories/2025/02/06/how-japan-keeps-its-trains-safe-from-earthquakes\nRailway Technology (2011) https://www.railway-technology.com/?p=23971\nBusiness Today (2026) https://www.businesstoday.in/amp/latest/trends/photo/indias-first-bullet-train-will-detect-earthquakes-and-stop-automatically-heres-the-full-safety-system-explained-544865-2026-07-23\nOutlook India (2024) https://www.outlookindia.com/national/mumbai-ahmedabad-bullet-train-nhsrcl-28-seismometers-earthquake-warning\n\n#dileepexplains #shorts #shinkansen #bullettrain #earthquake #japan #telugufacts",
-   "tags": [
-    "shinkansen",
-    "bullet train",
-    "japan bullet train earthquake",
-    "earthquake early warning",
-    "p wave",
-    "how bullet train stops in earthquake",
-    "shinkansen safety",
-    "mumbai ahmedabad bullet train",
-    "india bullet train",
-    "seismometer",
-    "2011 japan earthquake",
-    "world wonders",
-    "telugu facts",
-    "బుల్లెట్ ట్రైన్",
-    "భూకంపం",
-    "తెలుగు facts"
-   ],
-   "comment": "మన bullet train లో మీరు మొదట ఏ route లో ప్రయాణించాలనుకుంటున్నారు?"
-  },
-  {
    "id": "birds_wire_te",
    "topic": "birds_wire",
    "part": 0,
@@ -1232,35 +1202,6 @@
     "సైన్స్ ఫ్యాక్ట్స్"
    ],
    "comment": "మీ వీధిలో తీగల మీద ఎక్కువగా ఏ పక్షులు కూర్చుంటాయి?"
-  },
-  {
-   "id": "crow_gathering_te",
-   "topic": "crow_gathering",
-   "part": 0,
-   "group": "crow_gathering",
-   "r2": "s2work/shorts1/out/sh_crow_gathering_te.mp4",
-   "size": 107024968,
-   "trim_end": 0,
-   "title": "ఒక కాకి చనిపోతే కాకులన్నీ ఎందుకు గుమిగూడతాయి?",
-   "description": "చనిపోయిన కాకి చుట్టూ కాకులు గుమిగూడి అరవడం బాధ కాదు - అవి ప్రమాదం గురించి నేర్చుకుంటున్నాయని America లో కాకుల మీద జరిగిన పరిశోధన చెప్తోంది. ఆ ప్రయోగంలో కాకులు సుమారు మూడు రోజులు ఆ చోట ఆహారం తినలేదు, ఆరు వారాల దాకా అదే మనిషిని చూసి అరిచాయి.\nSources: University of Washington (Wild American crows use funerals to learn about danger) https://digital.lib.washington.edu/researchworks/items/0d98a4dc-1084-480a-9b66-dc2b994e3636/full\nNational Geographic (2015) https://www.nationalgeographic.com/animals/article/151003-animals-science-crows-birds-culture-brains\n\n#dileepexplains #shorts #crows #animalfacts #birdscience #telugufacts",
-   "tags": [
-    "why crows gather around dead crow",
-    "crow funeral",
-    "crows learn danger",
-    "crow intelligence",
-    "crows remember faces",
-    "smart birds",
-    "animal behaviour",
-    "bird facts",
-    "animal facts",
-    "science explained",
-    "telugu facts",
-    "కాకి",
-    "కాకులు ఎందుకు గుమిగూడతాయి",
-    "జంతువుల రహస్యాలు",
-    "పక్షుల సైన్స్"
-   ],
-   "comment": "మీ వీధిలో కాకులు ఇలా గుమిగూడటం మీరు ఎప్పుడైనా చూశారా?"
   },
   {
    "id": "lizard_ceiling_te",
@@ -1321,35 +1262,6 @@
     "అగ్గిపెట్టె తయారీ"
    ],
    "comment": "మీ ఇంట్లో ఇంకా అగ్గిపెట్టె వాడుతున్నారా?"
-  },
-  {
-   "id": "milk_boil_te",
-   "topic": "milk_boil",
-   "part": 0,
-   "group": "milk_boil",
-   "r2": "s2work/shorts1/out/sh_milk_boil_te.mp4",
-   "size": 64744053,
-   "trim_end": 0,
-   "title": "పాలు పొంగుతాయి, నీళ్ళు ఎందుకు పొంగవు?",
-   "description": "పాలు వేడెక్కగానే protein, కొవ్వు పైకి చేరి పల్చటి పొర కడతాయి. ఆ పొర మూతలా పని చేసి, ఆవిరి బుడగల్ని కింద చిక్కుకునేలా చేస్తుంది; అవి నురుగుగా మారి పొరను గిన్నె బయటికి తోస్తాయి. నీళ్ళకి ఆ పొర లేదు, అందుకే బుడగలు పగిలిపోతాయి.\nSources: America's Test Kitchen (why dairy boils over) https://www.americastestkitchen.com/cooksillustrated/how_tos/5727-preventing-dairy-from-boiling-over\nWikipedia (Milk watcher) https://en.wikipedia.org/wiki/Milk_watcher\nUniversity of Illinois Physics Van https://van.physics.illinois.edu/ask/listing/12799\nNewsOnAIR (India's share of world milk) https://www.newsonair.gov.in/india-consistently-retained-its-top-position-globally-in-milk-production-govt/\n\n#dileepexplains #shorts #milkboil #kitchenscience #everydayscience #telugufacts",
-   "tags": [
-    "why milk boils over",
-    "milk boils over but water doesn't",
-    "milk spill on stove",
-    "milk skin malai",
-    "milk foam science",
-    "boiling milk science",
-    "kitchen science",
-    "everyday science",
-    "food science",
-    "science explained",
-    "telugu facts",
-    "పాలు ఎందుకు పొంగుతాయి",
-    "పాలు పొంగడం",
-    "వంటింటి సైన్స్",
-    "సైన్స్ ఫ్యాక్ట్స్"
-   ],
-   "comment": "మీ ఇంట్లో పాలు ఎక్కువగా ఎవరి దగ్గర పొంగుతాయి?"
   },
   {
    "id": "railway_signal_te",
