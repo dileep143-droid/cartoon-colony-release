@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-12-01 12:55",
+ "updated": "2026-12-01 14:15",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -610,6 +610,38 @@
    "comment": "మీ నోటు అంచున ఈ గీతలు ఇంతకు ముందు గమనించారా? Comment లో చెప్పండి!"
   },
   {
+   "id": "dawki_river_te",
+   "topic": "dawki_river",
+   "part": 0,
+   "group": "dawki_river",
+   "r2": "s2work/shorts1/out/sh_dawki_river_te.mp4",
+   "size": 115524953,
+   "trim_end": 0,
+   "title": "గాల్లో తేలే Boat: Meghalaya Umngot river రహస్యం",
+   "description": "Meghalaya లోని Dawki దగ్గర Umngot river మీద చెక్క boats గాల్లో వేలాడుతున్నట్టు కనిపిస్తాయి. అసలు కారణం - పొడి నెలల్లో (సుమారు November నుంచి April) river లోకి బురద దాదాపు రాదు, ఎండ నేరుగా అడుగున రాళ్ళ మీద పడుతుంది, boat నీడ కింద రాళ్ళ మీద కనిపిస్తుంది. వర్షాకాలంలో బురద వచ్చి నీళ్ళు మట్టి రంగులోకి మారతాయి. Visuals are AI-made.\nSources: Meghalaya Tourism (Dawki) https://meghalayatourism.in/explore/destinations/by-region/jaintia-hills/dawki-shnongpdeng-darang/\nNews Arena, 27 Feb 2026 https://newsarenaindia.com/states/where-boats-float-on-air-the-story-of-dawki/70957\nTour Meghalaya (Dawki boat ride) https://www.tourmeghalaya.com/guide/dawki-boat-ride\n\n#dileepexplains #shorts #meghalaya #dawki #umngotriver #incredibleindia #telugufacts",
+   "tags": [
+    "dawki",
+    "umngot river",
+    "dawki river",
+    "meghalaya",
+    "floating boat",
+    "boat in air",
+    "clear water river",
+    "cleanest river india",
+    "west jaintia hills",
+    "khasi hills",
+    "northeast india",
+    "hidden wonders of india",
+    "telugu facts",
+    "డాకీ",
+    "ఉమ్ంగోట్ నది",
+    "మేఘాలయ",
+    "గాల్లో తేలే పడవ",
+    "తేటైన నీళ్ళు"
+   ],
+   "comment": "Meghalaya లో మీకు నచ్చిన ఇంకో అద్భుతం ఏది?"
+  },
+  {
    "id": "dubai_oil_te",
    "topic": "dubai_oil",
    "part": 0,
@@ -790,6 +822,38 @@
    "comment": "మీ ఊరి PHC లో antivenom ఉంటుందని మీకు తెలుసా? Comment చేయండి!"
   },
   {
+   "id": "baratang_mud_te",
+   "topic": "baratang_mud",
+   "part": 0,
+   "group": "baratang_mud",
+   "r2": "s2work/shorts1/out/sh_baratang_mud_te.mp4",
+   "size": 97585567,
+   "trim_end": 0,
+   "title": "చల్లని బురద అగ్నిపర్వతం: Andaman లోని Baratang",
+   "description": "Andaman దీవుల్లో Port Blair కి ఉత్తరాన ఉన్న Baratang లో నిప్పు లేని అగ్నిపర్వతం ఉంది - దీన్నే mud volcano అంటారు. భూమి లోతుల్లో కుళ్ళిన మొక్కలు, సముద్ర జీవుల నుంచి వచ్చిన gas (ఎక్కువగా methane) ఒత్తిడితో చల్లని బురదని రాతి పగుళ్ళ గుండా పైకి తోస్తుంది. రెండు వేల ఇరవై ఐదు October లో ఇది సుమారు ఇరవై ఏళ్ళ తర్వాత మళ్ళీ పెద్దగా ఉప్పొంగింది. ఇదే దీవుల్లోని Barren Island నిప్పు, lava ఉన్న అగ్నిపర్వతం. Visuals are AI-made.\nSources: The Tribune / GSI, 19 Oct 2025 https://www.tribuneindia.com/news/science-technology/samples-of-indias-only-active-mud-volcano-in-andaman-date-back-23-million-years-gsi\nThe Tribune, 3 Oct 2025 https://www.tribuneindia.com/news/india/indias-only-mud-volcano-erupts-after-20-years-in-andamans-baratang/amp\nThe Watchers, 3 Oct 2025 https://watchers.news/2025/10/03/rare-mud-volcano-eruption-forces-closure-of-tourist-site-in-andaman-islands/\n\n#dileepexplains #shorts #baratang #andaman #mudvolcano #telugufacts",
+   "tags": [
+    "baratang",
+    "baratang island",
+    "mud volcano",
+    "baratang mud volcano",
+    "andaman",
+    "andaman and nicobar",
+    "andaman islands",
+    "port blair",
+    "middle andaman",
+    "hidden wonders of india",
+    "india geography",
+    "cold mud volcano",
+    "methane gas",
+    "how mud volcano forms",
+    "telugu facts",
+    "బురద అగ్నిపర్వతం",
+    "అండమాన్",
+    "బారాటాంగ్"
+   ],
+   "comment": "భారత్ లో ఇంకే hidden wonder గురించి వినాలని ఉంది?"
+  },
+  {
    "id": "bee_dance_te",
    "topic": "bee_dance",
    "part": 0,
@@ -967,6 +1031,36 @@
     "డబ్బు భద్రత"
    ],
    "comment": "మీకు ఎప్పుడైనా double your money offer వచ్చిందా? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "polavaram_te",
+   "topic": "polavaram",
+   "part": 0,
+   "group": "polavaram",
+   "r2": "s2work/shorts1/out/sh_polavaram_te.mp4",
+   "size": 88801316,
+   "trim_end": 0,
+   "title": "గోదావరి వరదని ఆపకుండా Polavaram dam ఎలా కడుతున్నారు",
+   "description": "గోదావరిని ఆపలేం, దారి మాత్రమే మార్చగలం. అందుకే Polavaram లో ముందుగా నది పక్కన పొడి నేల మీద gates ఉన్న spillway కట్టారు. తర్వాత cofferdams నదిని spillway వైపు తిప్పాయి, ఇసుక లోంచి రాయి దాకా diaphragm wall కట్టారు, దాని మీద మట్టి రాళ్ళ main dam లేస్తోంది. 2026 నాటికి ఈ wall పూర్తయింది.\nSources: Polavaram Project Authority https://ppa.gov.in/WPSCore/Common/WebPages/Home/AboutProject.aspx\nSwarajya (Oct 2026 status) https://swarajyamag.com/news-brief/andhra-pradeshs-polavaram-project-crosses-90-per-cent-physical-progress-major-works-targeted-for-june-2027-completion\nWikipedia https://en.wikipedia.org/wiki/Polavaram_Project\n\n#dileepexplains #shorts #polavaram #godavari #engineering #andhrapradesh #telugufacts",
+   "tags": [
+    "polavaram project",
+    "polavaram dam",
+    "polavaram spillway",
+    "polavaram diaphragm wall",
+    "godavari river",
+    "cofferdam",
+    "diaphragm wall",
+    "how dams are built",
+    "earth and rock dam",
+    "indian engineering",
+    "toughest mega projects",
+    "telugu facts",
+    "పోలవరం ప్రాజెక్ట్",
+    "పోలవరం dam",
+    "గోదావరి",
+    "ఇంజనీరింగ్ అద్భుతం"
+   ],
+   "comment": "Polavaram దగ్గర గోదావరి వరదని మీరు ఎప్పుడైనా దగ్గర నుంచి చూశారా?"
   },
   {
    "id": "tuna_auction_te",
