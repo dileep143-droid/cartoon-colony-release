@@ -73,8 +73,8 @@ print(f"RESULT {code} channel has {len(have)} videos, queue {len(queue)}, {len(d
       f"(id map {sum(q['id'] in uploaded for q in queue)}, id tag {len(tagged)}, exact title {sum(q['title'][:100].strip() in have for q in queue)})"
       + (f" | WARNING {len(gone)} mapped videos not found on the channel (deleted?) - still treated as done: {gone[:5]}" if gone else ""), flush=True)
 
-def comment(vid, text):
-    yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": text}}}}).execute()
+def comment(vid, text):   # OWNER RULE 1 Dec 2026: NEVER post comments on our videos -> disabled (no API call)
+    raise RuntimeError("comments disabled by owner rule (1 Dec 2026)")
 
 # 1) comments that could not be posted earlier (video was still private) -> post once the video is public and has no comment from us
 byid = {q["id"]: q for q in queue}
