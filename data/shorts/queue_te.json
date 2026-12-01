@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-12-01 14:15",
+ "updated": "2026-12-01 14:26",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -229,6 +229,38 @@
    "comment": "మీ state లో మీకు నచ్చిన engineering wonder ఏది? Comment లో చెప్పండి!"
   },
   {
+   "id": "son_doong_te",
+   "topic": "son_doong",
+   "part": 0,
+   "group": "son_doong",
+   "r2": "s2work/shorts1/out/sh_son_doong_te.mp4",
+   "size": 113093717,
+   "trim_end": 0,
+   "title": "చీకటి గుహలో అడవి, మేఘాలు ఎలా వచ్చాయి",
+   "description": "Vietnam లోని Hang Son Doong, ఇప్పటిదాకా తెలిసిన ప్రపంచంలోనే అతి పెద్ద గుహ. ఒక నది సున్నపురాయిని కరిగిస్తూ పెద్ద సొరంగం తవ్వింది, తర్వాత పైకప్పు కొన్ని చోట్ల కూలి ఎండ లోపలికి వచ్చి అడవి పెరిగింది. వెచ్చటి తడి గాలి చల్లటి గాలిని తాకితే లోపలే మేఘాలు పుడతాయి. మన Meghalaya (మేఘాల ఇల్లు) లోని Krem Liat Prah, South Asia లోనే అతి పొడవైన గుహ.\nSources: Viet Nam News (2026) https://vietnamnews.vn/life-style/1763572/son-doong-cave-expedition-tour-fully-booked-until-2027.html\nNational Geographic (2011) https://www.nationalgeographic.com/magazine/article/vietnam-cave\nWikipedia https://en.wikipedia.org/wiki/Son_Doong_cave\nOutlook Traveller (2026) https://www.outlooktraveller.com/destinations/india/krem-liat-prah-a-deep-dive-into-south-asias-longest-cave\n\n#dileepexplains #shorts #sondoong #cave #vietnam #meghalaya #telugufacts",
+   "tags": [
+    "son doong",
+    "hang son doong",
+    "son doong cave",
+    "largest cave in the world",
+    "cave with jungle inside",
+    "cave with clouds inside",
+    "vietnam cave",
+    "phong nha",
+    "doline",
+    "krem liat prah",
+    "meghalaya caves",
+    "nature wonders",
+    "world wonders",
+    "telugu facts",
+    "సన్ డూంగ్ గుహ",
+    "ప్రపంచంలో పెద్ద గుహ",
+    "గుహలో అడవి",
+    "తెలుగు facts"
+   ],
+   "comment": "మీరు Meghalaya గుహలు చూశారా?"
+  },
+  {
    "id": "windturbine_te",
    "topic": "windturbine",
    "part": 0,
@@ -256,6 +288,37 @@
     "wind farm india"
    ],
    "comment": "తర్వాత ఏ 'ఎలా తయారు చేస్తారు' video చూడాలనుకుంటున్నారు? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "sea_to_water_te",
+   "topic": "sea_to_water",
+   "part": 0,
+   "group": "sea_to_water",
+   "r2": "s2work/shorts1/out/sh_sea_to_water_te.mp4",
+   "size": 79277067,
+   "trim_end": 0,
+   "title": "ఎడారి దేశం Saudi Arabia సముద్రాన్ని ఎలా తాగుతుంది",
+   "description": "ఏడాదంతా పారే నది లేని Saudi Arabia లో తాగే నీళ్ళు చాలా వరకు సముద్రం నుంచే వస్తాయి. పెద్ద pumps ఉప్పు నీళ్ళని చాలా సన్నని పొర గుండా నెడతాయి - నీళ్ళు దాటుతాయి, ఉప్పు ఆగిపోతుంది (reverse osmosis). తర్వాత ఖనిజాలు కలిపి, మిగిలిన ఉప్పు నీళ్ళని తిరిగి సముద్రంలోకి పంపుతారు. 2026 నాటికి మన పక్కనే Chennai కూడా Minjur, Nemmeli plants తో సముద్రాన్ని తాగుతోంది.\nSources: Climate Scorecard (Jun 2026) https://www.climatescorecard.org/2026/06/saudi-arabia-country-water-resources/\nMEED (Jul 2026) https://www.meed.com/saudi-water-privatisation-moves-beyond-assets-to-full-chain-performance\nAl Jazeera (Mar 2026) https://aljazeera.com/news/2026/3/12/how-much-of-the-gulfs-water-comes-from-desalination-plants\nSydney Desalination Plant https://sydneydesal.com.au/education/how-desalination-works/\nDT Next (Feb 2026) https://www.dtnext.in/news/chennai/perur-desalination-plant-to-add-400-mld-to-chennais-water-supply-by-2027\n\n#dileepexplains #shorts #saudiarabia #desalination #howitworks #chennai #telugufacts",
+   "tags": [
+    "saudi arabia water",
+    "desalination",
+    "sea water to drinking water",
+    "reverse osmosis",
+    "how desalination works",
+    "desert country water",
+    "saudi arabia desalination",
+    "chennai desalination plant",
+    "minjur desalination",
+    "nemmeli desalination",
+    "perur desalination plant",
+    "how it works",
+    "world wonders",
+    "telugu facts",
+    "సముద్రం నీళ్ళు",
+    "ఉప్పు నీళ్ళు తాగే నీళ్ళుగా",
+    "సౌదీ అరేబియా"
+   ],
+   "comment": "సముద్రం నుంచి వచ్చిన నీళ్ళు మీరు తాగుతారా?"
   },
   {
    "id": "vb1_te",
@@ -458,6 +521,36 @@
     "వందే భారత్ స్లీపర్ ఛార్జీ"
    ],
    "comment": "మీరు వందే భారత్ స్లీపర్ ఎక్కుతారా? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "derinkuyu_city_te",
+   "topic": "derinkuyu_city",
+   "part": 0,
+   "group": "derinkuyu_city",
+   "r2": "s2work/shorts1/out/sh_derinkuyu_city_te.mp4",
+   "size": 78355053,
+   "trim_end": 0,
+   "title": "ఇంటి గోడ వెనక నేల కింద ఊరు: Derinkuyu ఎలా బతికారు",
+   "description": "కథ ప్రకారం పంతొమ్మిది వందల అరవై మూడులో Turkey లో ఒకతను ఇంటి గోడ పగలగొడితే నేల కింద ఒక పూర్తి ఊరు బయటపడింది - Derinkuyu. మెత్తటి అగ్నిపర్వత బూడిద రాయి (tuff) ని అంతస్తు కింద అంతస్తుగా తొలిచారు; గాలి దారులు మంచి గాలిని అడుగు దాకా తెచ్చాయి, బావులు నీళ్లు ఇచ్చాయి, తిరగలి రాయి లాంటి గుండ్రటి రాతి తలుపులు లోపల నుంచి మూసేవారు. మన Ellora లో Kailasa గుడిని కూడా ఒకే రాయి నుంచి పై నుంచి కిందకి చెక్కారు.\nSources: Wikipedia https://en.wikipedia.org/wiki/Derinkuyu_underground_city\nHistory.com (2026) https://www.history.com/articles/derinkuyu-turkey-underground-city\nEarthDate (2025) https://www.earthdate.org/episodes/lost-underground-city\nWikipedia (Kailasa temple) https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora\n\n#dileepexplains #shorts #derinkuyu #undergroundcity #cappadocia #worldwonders #telugufacts",
+   "tags": [
+    "derinkuyu",
+    "derinkuyu underground city",
+    "underground city turkey",
+    "cappadocia",
+    "how people lived underground",
+    "ancient underground city",
+    "rolling stone door",
+    "ventilation shafts",
+    "tuff rock",
+    "kailasa temple ellora",
+    "world wonders",
+    "ancient engineering",
+    "telugu facts",
+    "నేల కింద ఊరు",
+    "అద్భుతాలు",
+    "తెలుగు facts"
+   ],
+   "comment": "నేల కింద ఇలాంటి ఊరిలో మీరు ఎన్ని రోజులు ఉండగలరు?"
   },
   {
    "id": "dth_rain_te",
@@ -792,6 +885,38 @@
    "comment": "జాతర, పండగ రద్దీలో మీరు ఎప్పుడైనా ఇరుక్కుపోయారా? Comment లో చెప్పండి."
   },
   {
+   "id": "palm_jumeirah_te",
+   "topic": "palm_jumeirah",
+   "part": 0,
+   "group": "palm_jumeirah",
+   "r2": "s2work/shorts1/out/sh_palm_jumeirah_te.mp4",
+   "size": 89927625,
+   "trim_end": 0,
+   "title": "ఇసుకతో చేసిన Palm Jumeirah అలలకు ఎందుకు కొట్టుకుపోదు",
+   "description": "Dubai లోని Palm Jumeirah కింద concrete పునాది లేదు, ఉన్నది సముద్రం అడుగు ఇసుక, రాళ్లు మాత్రమే. బయట సుమారు పదకొండు kilometres నెలవంక రాళ్ల గోడ అలలను ఆపుతుంది, dredger ఓడలు satellite సాయంతో ఇసుకను చెట్టు ఆకారంలో చిమ్మాయి, పొడవాటి కడ్డీలు ఆ ఇసుకను వణికించి గట్టిగా బిగించాయి. మన Mumbai కూడా ఒకప్పుడు ఏడు దీవులే.\nSources: Proto-Type journal, Memorial University (2013) https://journals.library.mun.ca/index.php/prototype/article/view/399\nUSC Illumin (2014) https://illumin.usc.edu/the-artificial-natural-world/\nProperty Finder (2026) https://www.propertyfinder.ae/blog/palm-jumeirah-facts/\nWikipedia https://en.wikipedia.org/wiki/Seven_Islands_of_Bombay\n\n#dileepexplains #shorts #palmjumeirah #dubai #engineering #worldwonders #telugufacts",
+   "tags": [
+    "palm jumeirah",
+    "dubai palm island",
+    "how palm jumeirah was built",
+    "man made island",
+    "artificial island dubai",
+    "why palm jumeirah does not wash away",
+    "rainbowing",
+    "dredger",
+    "breakwater",
+    "sand island",
+    "mumbai seven islands",
+    "world wonders",
+    "engineering explained",
+    "telugu facts",
+    "పామ్ జుమేరా",
+    "దుబాయ్ దీవి",
+    "ఇసుక దీవి",
+    "తెలుగు facts"
+   ],
+   "comment": "ఇసుకతో కట్టిన ఈ island మీద మీరు ఒక రోజు ఉండాలనుకుంటారా?"
+  },
+  {
    "id": "antivenom_te",
    "topic": "antivenom",
    "part": 0,
@@ -1093,6 +1218,38 @@
     "ఖరీదైన చేప"
    ],
    "comment": "ప్రపంచమంతా news లో రావడానికి మీరు ₹30 కోట్లు ఖర్చు పెడతారా? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "borra_caves_te",
+   "topic": "borra_caves",
+   "part": 0,
+   "group": "borra_caves",
+   "r2": "s2work/shorts1/out/sh_borra_caves_te.mp4",
+   "size": 96551067,
+   "trim_end": 0,
+   "title": "Araku చీకటి గుహలో రాతి ఊడలు: Borra గుహలు ఎలా పుట్టాయి",
+   "description": "మన Andhra Pradesh లో Araku దగ్గర Ananthagiri కొండల్లోని Borra గుహలు సుమారు ఎనభై మీటర్ల లోతు వరకు వెళ్తాయి అంటారు. కొంచెం పుల్లగా ఉండే వాన నీళ్ళు, Gosthani river నీళ్ళు చాలా కాలం పాటు మెత్తటి సున్నపురాయిని కరిగించి ఈ గుహని చేశాయి; ప్రతి చుక్క వదిలే సన్నని రాతి ఉంగరాలతో రాతి ఊడలు (stalactites) పెరిగాయి. Visuals are AI-made.\nSources: Wikipedia (Borra Caves) https://en.wikipedia.org/wiki/Borra_Caves\nAlluri Sitharama Raju district, Govt of AP https://allurisitharamaraju.ap.gov.in/forest-tourism/\nUS National Park Service (how cave formations grow) https://www.nps.gov/subjects/caves/speleothems.htm\n\n#dileepexplains #shorts #borracaves #araku #andhrapradesh #telugufacts #hiddenindia",
+   "tags": [
+    "borra caves",
+    "borra guhalu",
+    "araku valley",
+    "ananthagiri hills",
+    "araku caves",
+    "borra caves araku",
+    "how caves form",
+    "limestone cave",
+    "stalactites",
+    "stalagmites",
+    "gosthani river",
+    "andhra pradesh tourism",
+    "vizag tourism",
+    "hidden wonders of india",
+    "telugu facts",
+    "బొర్రా గుహలు",
+    "అరకు",
+    "సున్నపురాయి గుహ"
+   ],
+   "comment": "మీరు Borra గుహలు చూశారా, అక్కడ మీకు నచ్చిన రాతి ఆకారం ఏది?"
   }
  ]
 }
