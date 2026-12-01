@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-12-01 14:56",
+ "updated": "2026-12-01 15:06",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -258,6 +258,35 @@
     "చాక్లెట్"
    ],
    "comment": "నీకు మొటిమలు వస్తే నువ్వు ఏ తిండిని నిందిస్తావు?"
+  },
+  {
+   "id": "matchbox_te",
+   "topic": "matchbox",
+   "part": 0,
+   "group": "matchbox",
+   "r2": "s2work/shorts1/out/sh_matchbox_te.mp4",
+   "size": 60349803,
+   "trim_end": 0,
+   "title": "అగ్గిపుల్ల తన పెట్టె మీదే ఎందుకు వెలుగుతుంది?",
+   "description": "Safety match లో మంటని రెండుగా విడదీశారు: పుల్ల తలలో potassium chlorate, పెట్టె పట్టీ మీద red phosphorus, గాజు పొడి. గీసినప్పుడు రెండూ కొంచెం కలిసి, రాపిడి వేడికి వెలుగుతాయి. Tamil Nadu లోని Sivakasi, Kovilpatti ప్రాంతాలు అగ్గిపెట్టెల తయారీకి పేరు పొందాయి.\nSources: Wikipedia (Match - safety match chemistry) https://en.wikipedia.org/wiki/Match\nThe News Minute (matchbox Rs 2 from 1 Dec 2021, Tamil Nadu centres) https://www.thenewsminute.com/amp/story/tamil-nadu/december-1-matchbox-will-cost-rs-2-more-matchsticks-156858\nUniversity of Bristol (chemistry of matches) https://www.chm.bris.ac.uk/~paulmay/webprojects2002/upton/MATCH.DOC\n\n#dileepexplains #shorts #matchbox #howitsmade #everydayscience #telugufacts",
+   "tags": [
+    "why match lights only on box",
+    "safety match science",
+    "how matches are made",
+    "matchbox making",
+    "sivakasi matchbox",
+    "kovilpatti matches",
+    "red phosphorus strip",
+    "matchbox price rs 2",
+    "how it's made",
+    "everyday science",
+    "chemistry shorts",
+    "telugu facts",
+    "అగ్గిపెట్టె",
+    "అగ్గిపుల్ల ఎలా వెలుగుతుంది",
+    "అగ్గిపెట్టె తయారీ"
+   ],
+   "comment": "మీ ఇంట్లో ఇంకా అగ్గిపెట్టె వాడుతున్నారా?"
   },
   {
    "id": "chenab_te",
@@ -531,6 +560,36 @@
    "comment": "మీరు ఎప్పుడైనా వందే భారత్ లో ప్రయాణించారా? మీ అనుభవం Comment లో చెప్పండి!"
   },
   {
+   "id": "bird_perch_sleep_te",
+   "topic": "bird_perch_sleep",
+   "part": 0,
+   "group": "bird_perch_sleep",
+   "r2": "s2work/shorts1/out/sh_bird_perch_sleep_te.mp4",
+   "size": 63311153,
+   "trim_end": 0,
+   "title": "నిద్రలో పక్షులు కొమ్మ మీద నుండి ఎందుకు పడవు?",
+   "description": "కాకి కాలి వెనక ఒక సన్నని తాడు లాంటి భాగం (tendon) ఉంది. పక్షి నిద్రకి కూర్చున్నప్పుడు మోకాలు, మడమ వంగి ఆ తాడు బిగుసుకుని, వేళ్ళని కొమ్మ చుట్టూ క్లిప్ లాగా మూసేస్తుంది. లేచి నిలబడితే పట్టు వదులుతుంది. శాస్త్రవేత్తలు అనుకునేది: పట్టు ఎక్కువగా ఈ తాడుదే, పాదం మీద balance కూడా సాయం చేస్తుంది.\nSources: Audubon (roosting) https://www.audubon.org/news/how-can-birds-roost-one-leg\nIPM A Moment of Science https://www.ipm.org/amomentofscience/hang-on-sloopy/\nScienceABC https://www.scienceabc.com/nature/animals/why-dont-birds-fall-off-branches-when-they-sleep\nHow Everything Works https://howeverythingworks.com/how-birds-sleep-without-falling/\n\n#dileepexplains #shorts #birds #crow #animalsecrets #everydayscience #telugufacts",
+   "tags": [
+    "why birds do not fall when sleeping",
+    "how birds sleep on branch",
+    "bird tendon lock",
+    "perching mechanism",
+    "how do birds sleep",
+    "crow sleeping on tree",
+    "bird feet toes grip",
+    "animal science",
+    "everyday science",
+    "science explained",
+    "india facts",
+    "telugu facts",
+    "పక్షులు నిద్ర",
+    "కాకి నిద్ర",
+    "పక్షి కొమ్మ పట్టు",
+    "సైన్స్ ఫ్యాక్ట్స్"
+   ],
+   "comment": "మీ ఇంటి దగ్గర రాత్రి పక్షులు ఏ చెట్టు మీద నిద్రపోతాయి?"
+  },
+  {
    "id": "nocost_emi_te",
    "topic": "nocost_emi",
    "part": 0,
@@ -672,6 +731,36 @@
     "శాటిలైట్ సిగ్నల్"
    ],
    "comment": "మీ ఇంట్లో వర్షం పడితే TV ఎంతసేపు ఆగిపోతుంది? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "dog_eyeshine_te",
+   "topic": "dog_eyeshine",
+   "part": 0,
+   "group": "dog_eyeshine",
+   "r2": "s2work/shorts1/out/sh_dog_eyeshine_te.mp4",
+   "size": 62497331,
+   "trim_end": 0,
+   "title": "రాత్రి వీధి కుక్క కళ్ళు బండి వెలుగులో ఎందుకు మెరుస్తాయి?",
+   "description": "కుక్క కళ్ళలో బల్బులు లేవు. కంటి వెనక అద్దంలా పని చేసే ఒక పొర (tapetum lucidum) పట్టుకోని వెలుగుని వెనక్కి పంపుతుంది, దాంతో చీకట్లో బాగా కనిపిస్తుంది. ఆ వెనక్కి వచ్చిన వెలుగులో కొంత బయటికి వస్తుంది, అదే మెరుపు. అంటే మీ బండి వెలుగే తిరిగి వచ్చింది.\nSources: Nature Conservancy blog (eyeshine) https://blog.nature.org/2026/04/14/why-do-some-animals-eyes-glow-in-the-dark-the-science-of-eyeshine/\nVCA Animal Hospitals https://vcahospitals.com/shop/home/articles/why-do-pet-s-eyes-glow-in-the-dark\nWikipedia Tapetum lucidum https://en.wikipedia.org/wiki/Tapetum_lucidum\n\n#dileepexplains #shorts #streetdog #eyeshine #animalsecrets #everydayscience #telugufacts",
+   "tags": [
+    "why dog eyes glow at night",
+    "dog eyes headlight",
+    "eyeshine",
+    "tapetum lucidum",
+    "how dogs see in the dark",
+    "why cat eyes glow",
+    "animal eyes night",
+    "street dog India",
+    "animal science",
+    "everyday science",
+    "science explained",
+    "telugu facts",
+    "కుక్క కళ్ళు",
+    "కళ్ళు మెరుస్తాయి",
+    "రాత్రి కుక్క కళ్ళు",
+    "సైన్స్ ఫ్యాక్ట్స్"
+   ],
+   "comment": "మీ వీధిలో రాత్రి కళ్ళు మెరిసే జంతువు ఏది చూశారు?"
   },
   {
    "id": "bowling_15deg_te",
