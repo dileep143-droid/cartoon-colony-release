@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-12-01 15:47",
+ "updated": "2026-12-01 15:57",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -412,6 +412,35 @@
    "comment": "మీ state లో మీకు నచ్చిన engineering wonder ఏది? Comment లో చెప్పండి!"
   },
   {
+   "id": "agariya_salt_te",
+   "topic": "agariya_salt",
+   "part": 0,
+   "group": "agariya_salt",
+   "r2": "s2work/shorts1/out/sh_agariya_salt_te.mp4",
+   "size": 82853276,
+   "trim_end": 0,
+   "title": "ఎడారి లాంటి నేల నుంచి ఉప్పు ఎలా వస్తుంది?",
+   "description": "Gujarat లోని Little Rann of Kutch లో అగరియా కుటుంబాలు నేల కింది ఉప్పు నీటిని పంపుతో తోడి, వరుస మడుల్లో ఎండకి ఆరబెట్టి, ఉప్పు పలుకులని చేతులతో లాగుతారు. సముద్రం దగ్గర కాకుండా తయారయ్యే మన ఉప్పులో దాదాపు మూడో వంతు ఇక్కడే తయారవుతుంది.\nSources: Mongabay India (salt makers of the Little Rann of Kutch) https://india.mongabay.com/2021/10/when-salt-is-an-essential-commodity-and-salt-makers-are-not/\nDown To Earth (Little Rann salt workers and solar pumps) https://www.downtoearth.org.in/news/renewable-energy/great-change-in-little-rann-how-salt-workers-on-the-brink-in-gujarat-brought-about-a-solar-revolution-80652\n\n#dileepexplains #shorts #salt #kutch #howitsmade #telugufacts",
+   "tags": [
+    "how salt is made",
+    "agariya salt",
+    "little rann of kutch salt",
+    "salt pans gujarat",
+    "how it's made india",
+    "salt farming",
+    "agariya community",
+    "salt making process",
+    "solar salt",
+    "everyday india",
+    "food shorts",
+    "telugu facts",
+    "ఉప్పు ఎలా తయారవుతుంది",
+    "అగరియా ఉప్పు",
+    "ఉప్పు మడులు"
+   ],
+   "comment": "మీ ఇంట్లో ఉప్పు డబ్బా ఎక్కడ ఉంటుంది?"
+  },
+  {
    "id": "snake_poop_te",
    "topic": "snake_poop",
    "part": 0,
@@ -743,6 +772,37 @@
     "సైన్స్ ఫ్యాక్ట్స్"
    ],
    "comment": "మీ ఇంటి దగ్గర రాత్రి పక్షులు ఏ చెట్టు మీద నిద్రపోతాయి?"
+  },
+  {
+   "id": "darvaza_crater_te",
+   "topic": "darvaza_crater",
+   "part": 0,
+   "group": "darvaza_crater",
+   "r2": "s2work/shorts1/out/sh_darvaza_crater_te.mp4",
+   "size": 70239621,
+   "trim_end": 0,
+   "title": "ఎడారిలో ఏళ్లుగా మండుతున్న గుంత · Door to Hell అసలు కారణం",
+   "description": "Turkmenistan లోని Karakum ఎడారిలో ఉన్న Darvaza crater, దీన్నే Door to Hell అంటారు, ఏళ్ల తరబడి మండుతూనే ఉంది. ఇది శాపం కాదు - భూమి లోపల రాతి పొరల్లో ఉన్న natural gas పగుళ్ల నుంచి పైకి వస్తూ, గాలి తగలగానే కాలుతోంది. పంతొమ్మిది వందల డెబ్బై ఒకటి కథకి రాసిన ఆధారాలు లేవు. 2026 నాటికి పక్కన gas బావులు కొంత gas తీసుకుంటున్నాయి, మంటలు చాలా తగ్గాయి.\nSources: RFE/RL (Dec 2025) https://www.rferl.org/a/turkmenistan-gas-crater-extinguish-darvaza-fire/33637002.html\nRTE/AFP (Jun 2025) https://www.rte.ie/news/newslens/2025/0605/1516917-gateway-to-hell\nNational Geographic (2014) https://www.nationalgeographic.com/adventure/article/140716-door-to-hell-darvaza-crater-george-kourounis-expedition\nWikipedia https://en.wikipedia.org/wiki/Darvaza_gas_crater\n\n#dileepexplains #shorts #doortohell #darvaza #mystery #worldwonders #telugufacts",
+   "tags": [
+    "door to hell",
+    "darvaza gas crater",
+    "gates of hell",
+    "turkmenistan",
+    "karakum desert",
+    "burning crater",
+    "why darvaza crater burns",
+    "natural gas fire",
+    "methane",
+    "world wonders",
+    "mystery explained",
+    "jharia coal fire",
+    "cng gas",
+    "telugu facts",
+    "డోర్ టు హెల్",
+    "మండుతున్న గుంత",
+    "ఎడారి మిస్టరీ"
+   ],
+   "comment": "ఏళ్లుగా ఆరని ఇలాంటి మంట గురించి మీరు ఇంకెక్కడైనా విన్నారా?"
   },
   {
    "id": "nocost_emi_te",
@@ -1156,6 +1216,35 @@
     "యుఏఈ నిజాలు"
    ],
    "comment": "మీ కుటుంబంలో ఎవరైనా Gulf లో పని చేస్తున్నారా? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "filter_coffee_davara_te",
+   "topic": "filter_coffee_davara",
+   "part": 0,
+   "group": "filter_coffee_davara",
+   "r2": "s2work/shorts1/out/sh_filter_coffee_davara_te.mp4",
+   "size": 62388492,
+   "trim_end": 0,
+   "title": "ఫిల్టర్ కాఫీని అటూ ఇటూ ఎందుకు పోస్తారు?",
+   "description": "ఫిల్టర్ కాఫీ చిక్కటి డికాషన్ ని వేడి పాలు, చక్కెరతో కలిపి, టంబ్లర్ నుంచి డబరాలోకి ఎత్తు నుంచి అటూ ఇటూ పోస్తారు. ఇలా పోయడం వల్ల కాఫీలోకి గాలి కలిసి నురగ వస్తుంది, కాఫీ కొంచెం చల్లారుతుంది, చక్కెర కరుగుతుంది.\nSources: Wikipedia (Indian filter coffee) https://en.wikipedia.org/wiki/Indian_filter_coffee\nTasting Table (South Indian filter coffee) https://www.tastingtable.com/1734063/what-is-south-indian-filter-coffee\nOnmanorama (filter kaapi) https://www.onmanorama.com/food/recipe/2024/05/24/how-to-make-the-perfect-filter-kaapi-like-a-true-south-indian.amp.html\nINTACH (coffee filter with davara set) https://icharchive.intach.org/Myheritagedetail/Index?id=168\n\n#dileepexplains #shorts #filtercoffee #davara #everydayscience #telugufacts",
+   "tags": [
+    "filter coffee pouring",
+    "why filter coffee is poured back and forth",
+    "davara tumbler coffee",
+    "south indian filter coffee",
+    "filter kaapi",
+    "coffee froth",
+    "how filter coffee is made",
+    "coffee decoction",
+    "everyday india",
+    "food shorts",
+    "tiffin coffee",
+    "telugu facts",
+    "ఫిల్టర్ కాఫీ",
+    "డబరా టంబ్లర్",
+    "కాఫీ నురగ"
+   ],
+   "comment": "మీరు ఉదయం ఫిల్టర్ కాఫీ తాగుతారా, టీ తాగుతారా?"
   },
   {
    "id": "moai_walk_te",
@@ -1851,6 +1940,38 @@
     "ఖరీదైన చేప"
    ],
    "comment": "ప్రపంచమంతా news లో రావడానికి మీరు ₹30 కోట్లు ఖర్చు పెడతారా? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "fish_drink_te",
+   "topic": "fish_drink",
+   "part": 0,
+   "group": "fish_drink",
+   "r2": "s2work/shorts1/out/sh_fish_drink_te.mp4",
+   "size": 78615926,
+   "trim_end": 0,
+   "title": "చేపలు నీళ్ళు తాగుతాయా?",
+   "description": "చెరువు చేప రోహు నీళ్ళు దాదాపు తాగదు, సముద్రం చేప ఆపకుండా తాగుతుంది. కారణం ఉప్పు: చెరువు చేప ఒంట్లో ఉప్పు ఎక్కువ కాబట్టి నీళ్ళు లోపలికి వస్తాయి, సముద్రం చేప ఒంట్లో ఉప్పు తక్కువ కాబట్టి నీళ్ళు బయటికి లాగబడతాయి, అందుకే తాగి, ఉప్పుని మొప్పల ద్వారా బయటికి పంపుతుంది (osmosis).\nSources: McGill Office for Science and Society (do fish drink) https://www.mcgill.ca/oss/article/you-asked/do-fish-drink\nWSU Ask Dr. Universe (fish and sharks) https://askdruniverse.wsu.edu/2023/07/06/fish-sharks-drink-water/\nWikipedia Osmoregulation https://en.wikipedia.org/wiki/Osmoregulation\n\n#dileepexplains #shorts #fish #rohu #animalsecrets #everydayscience #telugufacts",
+   "tags": [
+    "do fish drink water",
+    "fish thirsty",
+    "freshwater fish drink",
+    "sea fish drink",
+    "osmosis fish",
+    "rohu fish",
+    "sea fish vs pond fish",
+    "fish gills salt",
+    "how fish stay hydrated",
+    "fish and water",
+    "animal science",
+    "everyday science",
+    "science explained",
+    "telugu facts",
+    "చేపలు నీళ్ళు తాగుతాయా",
+    "చేప దాహం",
+    "రోహు చేప",
+    "సైన్స్ ఫ్యాక్ట్స్"
+   ],
+   "comment": "మీరు ఏ చేప ఎక్కువగా తింటారు, చెరువు చేపా లేక సముద్రం చేపా?"
   },
   {
    "id": "borra_caves_te",
