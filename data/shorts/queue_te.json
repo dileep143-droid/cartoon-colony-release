@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-12-01 16:38",
+ "updated": "2026-12-01 16:48",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -223,6 +223,36 @@
     "ఆపిల్"
    ],
    "comment": "బ్యాటరీ మారిస్తే నీ ఫోన్ మళ్లీ వేగంగా పనిచేయొచ్చు, ఎప్పుడైనా ట్రై చేశావా?"
+  },
+  {
+   "id": "fastag_no_battery_te",
+   "topic": "fastag_no_battery",
+   "part": 0,
+   "group": "fastag_no_battery",
+   "r2": "s2work/shorts1/out/sh_fastag_no_battery_te.mp4",
+   "size": 50971274,
+   "trim_end": 0,
+   "title": "FASTag కి battery లేకుండా toll ఎలా కట్ అవుతుంది?",
+   "description": "FASTag స్టిక్కర్ లోపల చిప్, యాంటెన్నా మాత్రమే ఉంటాయి. toll లైన్ లోని reader పంపే రేడియో తరంగాల శక్తితో చిప్ మేల్కొని తన కోడ్ ని పంపుతుంది, దాంతో మీ account నుంచి toll కట్ అవుతుంది.\nSources: Electronics For You (FASTag sticker working) https://www.electronicsforu.com/technology-trends/learn-electronics/fastag-sticker-working\nWikipedia (Radio-frequency identification) https://en.wikipedia.org/wiki/Radio-frequency_identification\nWikipedia (FASTag) https://en.wikipedia.org/wiki/FASTag\n\n#dileepexplains #shorts #fastag #toll #everydayscience #telugufacts",
+   "tags": [
+    "fastag",
+    "fastag no battery",
+    "how fastag works",
+    "fastag rfid",
+    "passive rfid",
+    "fastag sticker",
+    "toll plaza",
+    "how toll plaza reads fastag",
+    "fastag explained",
+    "rfid tag",
+    "everyday science",
+    "everyday machines",
+    "india facts",
+    "telugu facts",
+    "FASTag ఎలా పని చేస్తుంది",
+    "toll plaza"
+   ],
+   "comment": "మీ FASTag మొదటిసారి toll దగ్గర ఎప్పుడు పని చేసింది?"
   },
   {
    "id": "pisa_tower_te",
@@ -1527,6 +1557,29 @@
    "comment": "Defence లో ఇంకా ఏ system గురించి తెలుసుకోవాలనుకుంటున్నారు? Comment లో చెప్పండి!"
   },
   {
+   "id": "charles_sobhraj_sweets_escape_te",
+   "topic": "charles_sobhraj_sweets_escape",
+   "part": 0,
+   "group": "charles_sobhraj_sweets_escape",
+   "r2": "s2work/shorts1/out/sh_charles_sobhraj_sweets_escape_te.mp4",
+   "size": 55218518,
+   "trim_end": 0,
+   "title": "Charles Sobhraj Tihar నుంచి Sweets తో ఎలా తప్పించుకున్నాడు? 🍬",
+   "description": "పందొమ్మిది వందల ఎనభై ఆరులో చార్లెస్ శోభరాజ్ పుట్టినరోజు పేరుతో తీహార్ జైల్లో గార్డులకు మత్తుమందు కలిపిన స్వీట్లు పంచి తప్పించుకున్నాడు; ఇరవై రెండు రోజుల తర్వాత ముంబై పోలీసులు గోవాలో మళ్లీ పట్టుకున్నారు.\nSources: ThePrint (PTI): Sobhraj's arrest from Goa https://theprint.in/india/scribe-recalls-how-charles-sobhrajs-arrest-from-goa-gave-him-biggest-story-of-his-journalistic-career/1277065\n\n#dileepexplains #shorts #telugufacts #edgyfacts #curiosity",
+   "tags": [
+    "charles sobhraj",
+    "tihar jail escape 1986",
+    "sobhraj sweets escape",
+    "bikini killer",
+    "crime story india",
+    "true crime",
+    "telugu facts",
+    "చార్లెస్ శోభరాజ్",
+    "తీహార్ జైలు"
+   ],
+   "comment": "జైల్లో పార్టీకి అనుమతి ఎలా ఇచ్చారని మీకు అనిపిస్తోంది? కామెంట్‌లో చెప్పండి"
+  },
+  {
    "id": "karimul_ambulance_te",
    "topic": "karimul_ambulance",
    "part": 0,
@@ -1585,6 +1638,29 @@
     "ఆరోగ్య నిజాలు"
    ],
    "comment": "మీ ఇంట్లో వేళ్ళు విరిస్తే ఎవరు తిడతారు? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "dark_circles_not_only_sleep_te",
+   "topic": "dark_circles_not_only_sleep",
+   "part": 0,
+   "group": "dark_circles_not_only_sleep",
+   "r2": "s2work/shorts1/out/sh_dark_circles_not_only_sleep_te.mp4",
+   "size": 44429820,
+   "trim_end": 0,
+   "title": "Dark Circles కి కారణం నిద్ర ఒక్కటేనా? 👀",
+   "description": "క్లీవ్‌ల్యాండ్ క్లినిక్: డార్క్ సర్కిల్స్‌కి కారణాలు కుటుంబ లక్షణం (జెనెటిక్స్), వయసుతో చర్మం పలుచబడి రక్తనాళాలు కనిపించడం, ఎండ వల్ల పెరిగే మెలనిన్. నిద్ర తక్కువైతే ఆ ప్రాంతం పాలిపోయి నలుపు ఎక్కువగా కనిపిస్తుంది. ఇది వైద్య సలహా కాదు.\nSources: Cleveland Clinic: Dark circles under eyes https://my.clevelandclinic.org/health/symptoms/23128-dark-circles-under-eyes\n\n#dileepexplains #shorts #telugufacts #edgyfacts #curiosity",
+   "tags": [
+    "dark circles causes",
+    "dark circles not sleep",
+    "under eye dark circles",
+    "genetics dark circles",
+    "skin care",
+    "health facts",
+    "telugu health",
+    "డార్క్ సర్కిల్స్",
+    "కళ్ల కింద నలుపు"
+   ],
+   "comment": "మీ కళ్ల కింద నలుపుకి కారణం ఏదని మీరు అనుకుంటున్నారు? కామెంట్‌లో చెప్పండి"
   },
   {
    "id": "yakutsk_stilts_te",
