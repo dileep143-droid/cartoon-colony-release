@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-12-01 15:06",
+ "updated": "2026-12-01 15:16",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -1454,6 +1454,36 @@
     "కొరియా సంస్కృతి"
    ],
    "comment": "మీ వయసు Korean age లో ఎంత అవుతుంది? Comment లో చెప్పండి!"
+  },
+  {
+   "id": "rooster_dawn_te",
+   "topic": "rooster_dawn",
+   "part": 0,
+   "group": "rooster_dawn",
+   "r2": "s2work/shorts1/out/sh_rooster_dawn_te.mp4",
+   "size": 56798364,
+   "trim_end": 0,
+   "title": "కోడిపుంజుకు తెల్లవారిందని ఎలా తెలుస్తుంది?",
+   "description": "మూసి ఉన్న చీకటి గూడులో కూడా కోడిపుంజు సూర్యోదయానికి ముందే కూస్తుంది. జపాన్ పరిశోధకులు చూస్తే, లైట్లు వేయడానికి రెండు మూడు గంటల ముందే కోళ్ళు కూశాయి, పగలూ రాత్రీ ఒకే మసక వెలుతురులో ఉంచినా రోజూ తెల్లవారే వేళకు కూస్తూనే ఉన్నాయి: శరీరం లోపలి గడియారం (body clock). వెలుతురు, శబ్దం తగిలినా కూస్తాయి, కానీ ఎక్కువగా ఉదయం వేళలోనే.\nSources: Nagoya University research highlight https://en.nagoya-u.ac.jp/news/articles/aip_highlights_042/\nNational Geographic (rooster crow, internal clock) https://www.nationalgeographic.com/animals/article/130318-rooster-crow-circadian-clock-science\nScienceDaily (Current Biology 2013) https://www.sciencedaily.com/releases/2013/03/130318132625.htm\n\n#dileepexplains #shorts #kodipunju #bodyclock #animalsecrets #everydayscience #telugufacts",
+   "tags": [
+    "కోడిపుంజుకు తెల్లవారిందని ఎలా తెలుస్తుంది",
+    "కోడి తెల్లవారుజామున ఎందుకు కూస్తుంది",
+    "కోడి కూత",
+    "కోడిపుంజు body clock",
+    "kodi ela koosthundi",
+    "rooster crow before sunrise",
+    "rooster body clock",
+    "circadian clock rooster",
+    "rooster crowing in the dark",
+    "Nagoya University rooster study",
+    "animal science",
+    "everyday science",
+    "science explained",
+    "telugu facts",
+    "పల్లెటూరు",
+    "కోడి గూడు"
+   ],
+   "comment": "మీ ఊరిలో ఉదయం ముందుగా వినిపించే శబ్దం ఏమిటి?"
   },
   {
    "id": "ponzi_te",
