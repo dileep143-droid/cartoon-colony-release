@@ -1,6 +1,6 @@
 {
  "lang": "te",
- "updated": "2026-12-01 16:58",
+ "updated": "2026-12-01 17:00",
  "items": [
   {
    "id": "crow_remembers_faces_years_te",
@@ -2120,6 +2120,37 @@
     "రైలు విశేషాలు"
    ],
    "comment": "మీ train ఎప్పుడైనా పొలాల మధ్య ఎర్ర signal దగ్గర ఆగిందా?"
+  },
+  {
+   "id": "upi_two_seconds_te",
+   "topic": "upi_two_seconds",
+   "part": 0,
+   "group": "upi_two_seconds",
+   "r2": "s2work/shorts1/out/sh_upi_two_seconds_te.mp4",
+   "size": 71494243,
+   "trim_end": 0,
+   "title": "UPI payment లో ఆ కొన్ని సెకన్లలో ఏం జరుగుతుంది?",
+   "description": "UPI లో డబ్బు కాదు, సందేశాలే ప్రయాణిస్తాయి: మీ app, భాగస్వామ్య బ్యాంకు, NPCI, మీ బ్యాంకు (PIN, balance చూసేది ఇదొక్కటే), షాపు బ్యాంకు. బ్యాంకులు తమలో తాము తర్వాత లెక్క తేల్చుకుంటాయి.\nSources: NPCI UPI Consolidated Circular 2026 (UPI overview, UPI PIN authentication by the remitter bank, response times, settlement) https://www.npci.org.in/uploads/UPI_Consolidated_Circular_0641e910f7.pdf\nRazorpay (UPI explained, payment flow) https://razorpay.com/learn/upi/\nWikipedia (Unified Payments Interface) https://en.wikipedia.org/wiki/Unified_Payments_Interface\n\n#dileepexplains #shorts #upi #npci #indiafacts #telugufacts",
+   "tags": [
+    "how upi works",
+    "upi payment in seconds",
+    "what happens when you pay with upi",
+    "npci",
+    "upi pin",
+    "upi explained",
+    "how upi payment works",
+    "upi settlement",
+    "digital payments india",
+    "upi transaction",
+    "phone payment",
+    "india facts",
+    "everyday science",
+    "everyday machines",
+    "telugu facts",
+    "UPI ఎలా పని చేస్తుంది",
+    "UPI payment"
+   ],
+   "comment": "మీరు రోజులో ఎన్నిసార్లు UPI తో చెల్లిస్తారు?"
   },
   {
    "id": "kabaddi_cant_te",
